@@ -1,12 +1,12 @@
 
 To select articles, chairs usually look at the list in Events I'm Chairing > Manage Event > Submissions. Here, chairs can apply different filters on the list of submitted papers and edit their information.
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/image_8.png)
+![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/wiki/image_8.png)
 
 Also, chairs can look at the list of papers in Events I'm Chairing > Manage Event > Submissions Rank. Here, chairs can filter, sort, and select which papers to accept or reject.
 When the list is requested it is possible to order the articles by the average of the scores ("Avg." Or "Gavg"), where the articles with a higher average represent the articles with the best "notes" of the reviewers. The averages are calculated using the scores values ​​of the article reviews and weights configured in the review form. Remember that the weights of the review form can be changed even after the revisions have been completed, but the remaining items should not be changed.
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/image_9.png)
+![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/wiki/image_9.png)
 
 Would you like the acceptance message from the paper and tutorials, for example, to be different?
 To notify articles of different tracks or categories, you can do the following way:
