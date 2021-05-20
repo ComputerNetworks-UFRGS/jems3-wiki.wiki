@@ -8,10 +8,10 @@ Most of the scientific events go through the following phases: (i) event creatio
 
 [Paper Submission phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Paper-submission-phase)
 
-[Paper Review phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Paper-review-phase)
+[Paper Review phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Paper-review-phase) (TODO)
 
 [Rebuttal and Discussion phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Rebuttal-and-discussion-phase)
 
-[TPC Meeting phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/TPC-meeting-phase)
+[TPC Meeting phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/TPC-meeting-phase) (TODO)
 
 [Paper Selection and Notification phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Paper-selection-and-notification-phase)
