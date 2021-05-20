@@ -42,6 +42,7 @@ There are 5 e-mail templates that can be configured (see the figure below).
 
 ### Paper review phase
 
+TODO
 --
 
 ### Rebuttal and discussion phase
@@ -79,6 +80,7 @@ Here, you can define the period (start and end) of the Discussion phase.
 
 ### TPC meeting phase
 
+TODO
 --
 
 ### Paper selection and notification phase
