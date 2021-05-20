@@ -1,4 +1,4 @@
-# JEMS3 Manual - English
+# JEMS3 Manual English
 
 ## Help For TPC Chairs
 
