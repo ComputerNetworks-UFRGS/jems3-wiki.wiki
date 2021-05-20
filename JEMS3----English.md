@@ -2,7 +2,7 @@
 
 ## Help For TPC Chairs
 
-Most of the scientific events go through the following phases: (i) event creation, (ii) paper submission, (iii) paper review, (iv) rebuttal and discussion, (v) technical program committee meeting, (vi) paper selection, (vii) paper publication, and (viii) event realization. All phases can be easily configured through the Event Wizard, from where the event chair can follow each phase and access each configuration in a centralized way. To access the Event Wizard, just go to Manage Event > Event > Wizard. More information on the configuration options available in each of these phases are provided to TPC Chairs in the following:
+Most of the scientific events go through the following phases: (i) event creation, (ii) paper submission, (iii) paper review, (iv) rebuttal and discussion, (v) technical program committee meeting, and (vi) paper selection and notification. All phases can be easily configured through the Event Wizard, from where the event chair can follow each phase and access each configuration in a centralized way. To access the Event Wizard, just go to Manage Event > Event > Wizard. More information on the configuration options available in each of these phases are provided to TPC Chairs in the following:
 
 ### Event creation phase
 
@@ -81,30 +81,25 @@ Here, you can define the period (start and end) of the Discussion phase.
 
 --
 
-### Paper selection phase
+### Paper selection and notification phase
 
-To select articles, chairs usually look at the list in Chair-> Papers-> List papers, by selecting the "Average review score" in "Fields to show:". When the list is requested it is possible to order the articles by the average of the scores ("Avg." Or "Gavg"), where the articles with a higher average represent the articles with the best "notes" of the reviewers. The averages are calculated using the scores values ​​of the article reviews and weights configured in the review form. Remember that the weights of the review form can be changed even after the revisions have been completed, but the remaining items should not be changed.
+To select articles, chairs usually look at the list in Events I'm Chairing > Manage Event > Submissions. Here, chairs can apply different filters on the list of submitted papers and edit their information.
+
+(insert image_8)
+
+Also, chairs can look at the list of papers in Events I'm Chairing > Manage Event > Submissions Rank. Here, chairs can filter, sort, and select which papers to accept or reject.
+When the list is requested it is possible to order the articles by the average of the scores ("Avg." Or "Gavg"), where the articles with a higher average represent the articles with the best "notes" of the reviewers. The averages are calculated using the scores values ​​of the article reviews and weights configured in the review form. Remember that the weights of the review form can be changed even after the revisions have been completed, but the remaining items should not be changed.
+
+(insert image_9)
 
 Would you like the acceptance message from the paper and tutorials, for example, to be different?
-
 To notify articles of different tracks or categories, you can do the following way:
 
-1 - Mark the accepted and rejected articles, leaving the status of the posters as "active".
-2 - Change the accepted / rejected template for the articles.
-3 - Notify the authors using the "Chair-> Reviews-> Notify Authors" option.
-4 - Then mark the the papers of the other track (eg:posters) as "accepted / rejected" and modify the email template accordingly.
-5 - To notify the authors again, being that of this second time only the authors of tutorials will be notified because the system does not notify twice.
+1. Go to Notify Authors menu. Here, you can see all papers and their current status (accepted/rejected);
+2. Select the papers you want to notify;
+3. Click on "Click here to edit the e-mail template to be used";
+4. Select the type of e-mail from the list;
+5. Update the template and go back to Notify Authors menu;
+6. Click on "Notify Authors".
 
-Another option would be to use the variables in the email template to indicate if it is "article / poster" but in that case the messages would have to be virtually identical where only one phrase such as "your submission was accepted as $ trackname / $ categoryname" could be used .
-
-How to mark a paper as accepted as a full article or as a poster?
-
-Submitted articles / manuscripts can be sorted by track or by category, Chair-> Configure-> Categories. This is the only way to differentiate submissions.
-
---
-
-### Paper publication phase
-
---
-
-### Event realization phase
+Another option would be to use the variables in the email template to indicate if it is "article/poster" but in that case, the messages would have to be virtually identical where only one phrase such as "your submission was accepted as $trackname/$categoryname" could be used.
