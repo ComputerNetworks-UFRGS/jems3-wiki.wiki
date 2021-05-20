@@ -5,12 +5,13 @@
 Most of the scientific events go through the following phases: (i) event creation, (ii) paper submission, (iii) paper review, (iv) rebuttal and discussion, (v) technical program committee meeting, and (vi) paper selection and notification. All phases can be easily configured through the Event Wizard, from where the event chair can follow each phase and access each configuration in a centralized way. To access the Event Wizard, just go to Manage Event > Event > Wizard. More information on the configuration options available in each of these phases are provided to TPC Chairs in the following:
 
 [Event Creation phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Event-Creation-phase)
-### Paper submission phase
 
-### Paper review phase
+[Paper Submission phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Paper-submission-phase)
 
-### Rebuttal and discussion phase
+[Paper Review phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Paper-review-phase)
 
-### TPC meeting phase
+[Rebuttal and Discussion phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Rebuttal-and-discussion-phase)
 
-### Paper selection and notification phase
+[TPC Meeting phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/TPC-meeting-phase)
+
+[Paper Selection and Notification phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Paper-selection-and-notification-phase)
