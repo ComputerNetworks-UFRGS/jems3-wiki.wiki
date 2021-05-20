@@ -25,4 +25,4 @@ To enable the Discussion, just go to:
 
 Here, you can define the period (start and end) of the Discussion phase.
 
-(image_7)
+![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/image_7.png)
