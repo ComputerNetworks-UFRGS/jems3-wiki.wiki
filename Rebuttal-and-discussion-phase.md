@@ -11,17 +11,17 @@ In summary what happens is:
 
 At the time the discussion period is open the reviewers are not notified automatically, the event chair must advise the reviewers that it is possible to discuss the reviews. This can be done in two different ways:
 
-1. By sending an email through the Events I'm Chairing > Manage Event > People > Send email interface to all reviewers of all articles indicating that it is possible to discuss peer reviews if they find it necessary;
-2. By sending an initial discussion message on articles that have conflicting reviews. Articles with conflicting reviews can be identified through the Span information available at Events I'm Chairing > Manage Event > Submissions.
+1. By sending an email through the _Events I'm Chairing > Manage Event > People > Send email_ interface to all reviewers of all articles indicating that it is possible to discuss peer reviews if they find it necessary;
+2. By sending an initial discussion message on articles that have conflicting reviews. Articles with conflicting reviews can be identified through the Span information available at _Events I'm Chairing > Manage Event > Submissions_.
 To enable the Rebuttal, just go to:
 
-* Events I'm Chairing > Manage Event > Reviews > Configuration > Rebuttal;
+* _Events I'm Chairing > Manage Event > Reviews > Configuration > Rebuttal_;
 
 You can enable the Rebuttal option and set the period (start and end) for the rebuttal.
 
 To enable the Discussion, just go to:
 
-* Events I'm Chairing > Manage Event > Reviews > Configuration > Enable Discussion Messages;
+* _Events I'm Chairing > Manage Event > Reviews > Configuration > Enable Discussion Messages_;
 
 Here, you can define the period (start and end) of the Discussion phase.
 
