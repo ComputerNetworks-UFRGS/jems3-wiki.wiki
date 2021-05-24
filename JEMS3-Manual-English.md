@@ -1,5 +1,3 @@
-# JEMS3 Manual English
-
 ## Help For TPC Chairs
 
 Most of the scientific events go through the following phases: (i) _event creation_, (ii) _paper submission_, (iii) _paper review_, (iv) _rebuttal and discussion_, (v) _technical program committee meeting_, and (vi) _paper selection and notification_. All phases can be easily configured through the Event Wizard, from where the event chair can follow each phase and access each configuration in a centralized way. To access the Event Wizard, just go to Manage Event > Event > Wizard. More information on the configuration options available in each of these phases are provided to TPC Chairs in the following:
