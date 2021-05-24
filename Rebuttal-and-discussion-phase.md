@@ -26,3 +26,5 @@ To enable the Discussion, just go to:
 Here, you can define the period (start and end) of the Discussion phase.
 
 ![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/wiki/image_7.png)
+
+Next step: [TPC Meeting phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/TPC-meeting-phase)
