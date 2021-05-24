@@ -10,4 +10,4 @@ To create a new event on JEMS3, do the following:
 
 Once accepted, your event will appear in the Chairing section of the _Events I'm Chairing_ menu.
 
-Next: [Paper Submission phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Paper-submission-phase)
+Next step: [Paper Submission phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Paper-submission-phase)
