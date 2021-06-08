@@ -1,4 +1,4 @@
-The paper submission phase includes the following configuration steps: 
+The paper submission phase has the following configuration steps: 
 
 1. Adjust the e-mail templates that are related to the review phase. Go to _Settings > Email Templates_. There are 11 templates that can be configured. Some of them are shown in the figure.
 
@@ -16,8 +16,21 @@ After defining the invitation list, select the members that will receive the inv
 
 ![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/wiki/image_12.png)
 
-
 3. Configure the review form
+
+The review form can be accessed in _Settings > Review form_. To edit the review form click on "Edit".
+
+<image>
+ 
+Questions can be added, modified, or removed from the review form. Alternatively, you can import questions from other events. Questions can be defined using three different formats: checkbox, radio buttons, or text. For checkbox and radio buttons you must define two parameters: a Global Weight and a Weight. The sum of all (global) weights should be either 1 (one) or 0 (zero). These weights are used to calculate the average (score) of the paper, as follows:
+
+Average (Avg) = sum
+Global average (GAvg) = sum(
+
+Global weight: the weight of the review
+Weight: the weight of each question
+
+
 4. Configure the review
 5. Assign reviews to the TPC members
 6. Notify reviewers
