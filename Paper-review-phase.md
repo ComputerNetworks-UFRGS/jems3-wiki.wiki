@@ -42,7 +42,9 @@ Example:
 Suppose the review form has 3 questions configured as follows:
 
 1 - ORIGINALITY: 1 ~ 5 , Weight 0.5, Global Weight 0.0
+
 2 - RECOMMENDATION: 1 ~ 5 , Weight 0.5, Global Weight 0.0
+
 3 - CONFIDENCE IN THE EVALUATION: 1 ~ 5 , Weight 0.0, Global Weight 1.0
 
 And the reviews are filled as follows:
@@ -54,16 +56,18 @@ Reviewer 2 | 5 | 5 | 5 |     10     |    1.0    |
 Reviewer 3 | 5 | 5 | 5 |     10     |    1.0    |
 ------------------------------------------------
 
-average(1) = (4/5*0.5 + 4/5*0.5 + 3/5*0.0)*10 = 8
-average(2) = (5/5*0.5 + 5/5*0.5 + 5/5*0.0)*10 = 10
-average(3) = (5/5*0.5 + 5/5*0.5 + 5/5*0.0)*10 = 10
+average(1) = (4/5 * 0.5 + 4/5 * 0.5 + 3/5 * 0.0) * 10 = 8
 
-weight(1) = (4/5*0.0 + 4/5*0.0 + 3/5*1.0) = 0.6
-weight(2) = (5/5*0.0 + 5/5*0.0 + 5/5*1.0) = 1.0
-weight(3) = (5/5*0.0 + 5/5*0.0 + 5/5*1.0) = 1.0
+average(2) = (5/5 * 0.5 + 5/5 * 0.5 + 5/5 * 0.0) * 10 = 10
+
+average(3) = (5/5 * 0.5 + 5/5 * 0.5 + 5/5 * 0.0) * 10 = 10
+
+weight(1) = (4/5 * 0.0 + 4/5 * 0.0 + 3/5 * 1.0) = 0.6
+weight(2) = (5/5 * 0.0 + 5/5 * 0.0 + 5/5 * 1.0) = 1.0
+weight(3) = (5/5 * 0.0 + 5/5 * 0.0 + 5/5 * 1.0) = 1.0
 
 Avg = (8 + 10 + 10) / 3 = 9.33
-GAvg = (8*0.6 + 10*1.0 + 10*1.0) / (0.6 + 1.0 + 1.0) = 9.53
+GAvg = (8 * 0.6 + 10 * 1.0 + 10 * 1.0) / (0.6 + 1.0 + 1.0) = 9.53
 
 4. Configure the review
 5. Assign reviews to the TPC members
