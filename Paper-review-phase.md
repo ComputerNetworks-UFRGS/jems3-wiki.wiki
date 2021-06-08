@@ -22,10 +22,15 @@ The review form can be accessed in _Settings > Review form_. To edit the review 
 
 <image>
  
-Questions can be added, modified, or removed from the review form. Alternatively, you can import questions from other events. Questions can be defined using three different formats: checkbox, radio buttons, or text. For checkbox and radio buttons you must define two parameters: a Global Weight and a Weight. The sum of all (global) weights should be either 1 (one) or 0 (zero). These weights are used to calculate the average (score) of the paper, as follows:
+Questions can be added, modified, or removed from the review form. Alternatively, you can import questions from other events. Questions can be defined using three different formats: checkbox, radio buttons, or text. For checkbox and radio buttons you must define two parameters: a Global Weight and a Weight. The sum of all (global) weights should be either 1 (one) or 0 (zero). These weights are used to calculate the average and the global (weighted) average of the paper, as follows:
 
-Average (Avg) = sum
-Global average (GAvg) = sum(
+* Average (Avg) = sum(average(i))/N, where i: {1..N}, and N is the number of reviews
+* Global average (GAvg) = sum(average(i)*weight(i))/weight(i), where i: {1..N}, and N is the number of reviews
+
+The average and weight of the ith review is given by:
+
+* average(i) = sum(score(j)/max_score * weight_question(j) * 10, where
+* weight(i) = sum(score(j)/max_score * global_weight_question(j)
 
 Global weight: the weight of the review
 Weight: the weight of each question
