@@ -59,7 +59,7 @@ Reviewer 2 | 5 | 5 | 5 |
 
 Reviewer 3 | 5 | 5 | 5 |
 
-The average and weight of each review is calculated as:
+The average and weight of each review is calculated by:
 
 average(1) = (4/5 * 0.5 + 4/5 * 0.5 + 3/5 * 0.0) * 10 = 8
 
