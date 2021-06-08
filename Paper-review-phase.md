@@ -4,9 +4,17 @@ The paper submission phase includes the following configuration steps:
 
 ![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/wiki/image_10.png)
 
-2. Define and invite the members of the TPC 
+2. Add or invite TPC members
 
-TPC members can be invited or added directly to the TPC. 
+TPC members can be invited or added directly to the TPC list. To add a member to the TPC go to _People > TPC Members_ and search for members that are already registered in JEMS. Optionally, a new user can be created and added to the TPC.
+
+![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/wiki/image_11.png)
+
+Alternatively, TPC members can be added to an invitation list. To do so, search for existing users using the corresponding search bar (or create a new user). An invitation list can also be inherited from another event.
+
+After defining the invitation list, select the members that will receive the invitation e-mail and click on "Send" as shown in the figure.
+
+![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/wiki/image_12.png)
 
 
 3. Configure the review form
