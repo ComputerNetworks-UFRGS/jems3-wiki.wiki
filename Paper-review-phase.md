@@ -21,6 +21,8 @@ After defining the invitation list, select the members that will receive the inv
 The review form can be accessed in _Settings > Review form_. To edit the review form click on "Edit".
 
 ![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/wiki/image_13.png)
+
+![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/wiki/image_14.png)
  
 Questions can be added, modified, or removed from the review form. Alternatively, you can import questions from other events. Questions can be defined using three different formats: checkbox, radio buttons, or text. For checkbox and radio buttons you must define two parameters: a Global Weight and a Weight. The sum of all (global) weights should be either 1 (one) or 0 (zero). These weights are used to calculate the average and the global (weighted) average of the paper, as follows:
 
@@ -49,12 +51,15 @@ Suppose the review form has 3 questions configured as follows:
 
 And the reviews are filled as follows:
 
-Questions  | 1 | 2 | 3 | average(i) | weight(i) |
------------+---+---+---+------------+-----------|
-Reviewer 1 | 4 | 4 | 3 |      8     |    0.6    |
-Reviewer 2 | 5 | 5 | 5 |     10     |    1.0    |
-Reviewer 3 | 5 | 5 | 5 |     10     |    1.0    |
-------------------------------------------------
+**Questions  | 1 | 2 | 3 |**
+
+Reviewer 1 | 4 | 4 | 3 |
+
+Reviewer 2 | 5 | 5 | 5 |
+
+Reviewer 3 | 5 | 5 | 5 |
+
+The average and weight of each review is calculated as:
 
 average(1) = (4/5 * 0.5 + 4/5 * 0.5 + 3/5 * 0.0) * 10 = 8
 
@@ -68,7 +73,10 @@ weight(2) = (5/5 * 0.0 + 5/5 * 0.0 + 5/5 * 1.0) = 1.0
 
 weight(3) = (5/5 * 0.0 + 5/5 * 0.0 + 5/5 * 1.0) = 1.0
 
+Therefore,
+
 Avg = (8 + 10 + 10) / 3 = 9.33
+
 GAvg = (8 * 0.6 + 10 * 1.0 + 10 * 1.0) / (0.6 + 1.0 + 1.0) = 9.53
 
 4. Configure the review
