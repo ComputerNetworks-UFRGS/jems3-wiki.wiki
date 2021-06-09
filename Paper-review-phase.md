@@ -24,20 +24,17 @@ The review form can be accessed in _Settings > Review form_. To edit the review 
 
 ![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/wiki/image_14.png)
  
-Questions can be added, modified, or removed from the review form. Alternatively, you can import questions from other events. Questions can be defined using three different formats: checkbox, radio buttons, or text. For checkbox and radio buttons you must define two parameters: a Global Weight and a Weight. The sum of all (global) weights should be either 1 (one) or 0 (zero). These weights are used to calculate the average and the global (weighted) average of the paper, as follows:
+Questions can be added, modified, or removed from the review form. Alternatively, you can import questions from other events. Questions can be defined using three different formats: checkbox, radio buttons, or text. For checkbox and radio buttons you must define two parameters: a Global Weight and a Weight. The sum of all (global) weights should be either 1 (one) or 0 (zero). These weights are used to calculate the average and the global (weighted) average of the paper, which, in turn, can be used to rank the papers. The average and global average of a paper are calculated as follows:
 
 * Average (Avg) = sum(average(i))/N, where i: {1..N}, and N is the number of reviews of the paper
-* Global average (GAvg) = sum(average(i)*weight(i))/sum(weight(i)), where i: {1..N}, and N is the number of reviews of the paper
+* Global Average (GAvg) = sum(average(i)*weight(i))/sum(weight(i)), where i: {1..N}, and N is the number of reviews of the paper
 
-The average and weight of the ith review is given by:
+The average and weight of the ith review are given by:
 
 * average(i) = sum(score(j)/max_score * weight_question(j) * 10, where j: {1..M}, and M is the number of questions that have a score in review i
 * weight(i) = sum(score(j)/max_score * global_weight_question(j), where j: {1..M}, and M is the number of questions that have a score of review i
 
-The variables weight_question(j) and global_weight_question(j) are defined in the review form for each question (checkbox or radio). These are subjected to:
-
-* 0 <= sum(weight_question(j)) <= 1
-* 0 <= sum(global_weight_question(j)) <= 1
+The variables weight_question(j) and global_weight_question(j) are defined in the review form for each question.
 
 Example: 
 
@@ -78,6 +75,8 @@ Therefore,
 Avg = (8 + 10 + 10) / 3 = 9.33
 
 GAvg = (8 * 0.6 + 10 * 1.0 + 10 * 1.0) / (0.6 + 1.0 + 1.0) = 9.53
+
+In the example, Reviewer 1 gave the lowest score but this review has the lowest influence in the Global Average of the paper since the score for the question 3 (Confidence in the evaluation) is lower than the other two reviewers.
 
 4. Configure the review
 5. Assign reviews to the TPC members
