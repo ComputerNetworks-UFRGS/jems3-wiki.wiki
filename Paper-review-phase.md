@@ -79,12 +79,24 @@ GAvg = (8 * 0.6 + 10 * 1.0 + 10 * 1.0) / (0.6 + 1.0 + 1.0) = 9.53
 In the example, Reviewer 1 gave the lowest score but this review has the lowest influence in the Global Average of the paper since the score for the question 3 (Confidence in the evaluation) is lower than the other two reviewers.
 
 4. Configure the review
+
+The review can configured in _Reviews > Configuration_.
+
+![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/wiki/image_15.png)
+
+* DEADLINE: expected date for reviews to be submitted.
+* BLOCK REVIEW, REVIEWERS CANNOT EDIT REVIEW: allows the blocking/unblocking of reviews.
+* ANONYMOUS: controls if a TPC member/editor can view the identities of the other reviewers of a paper. By default, if the TPC chair is an author of a paper, the identities of the reviewers are anonymized.
+* VISUALIZATION: controls if a TPC member/editor can view only his/her own reviews, the reviews he/she assigned to others, or all reviews. It is also possible to allow authors to view the reviews. This is important in the case the event has a rebuttal phase.
+* ASSIGN AND CLAIM OF SUBMISSION: controls if the TPC member/editor can assign reviews to reviewers that are not TPC Members and if 
+TPC member can claim submissions with status 'PENDING'.
+* REVIEW CONFLICT RESOLUTION: based on the reviews, JEMS calculates the _span_ of a paper. The span is the difference between the highest and the lowest score of a paper. A large span means there is a conflict. It is possible to define two span limits (A and B). Span values between span limits A and B means conflict. Span values greater than B means serious conflict.
+* REVIEW PROCESS: defines the number of reviews required by paper and the number of reviews each TPC member should complete.
+* REBUTTAL: allows the configuration of the rebuttal period.
+* DISCUSSION MESSAGE: allows the configuration of the discussion period.
+
 5. Assign reviews to the TPC members
 6. Notify reviewers
-7. Monitor reviewers
-
-
-
 
 
 Next phase: [Rebuttal and Discussion phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Rebuttal-and-discussion-phase)
