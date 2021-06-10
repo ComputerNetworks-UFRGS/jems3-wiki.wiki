@@ -6,7 +6,7 @@ Most of the scientific events go through the following phases: (i) _event creati
 
 [Paper Submission phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Paper-submission-phase)
 
-[Paper Review phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Paper-review-phase) (TODO)
+[Paper Review phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Paper-review-phase) (DOING)
 
 [Rebuttal and Discussion phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Rebuttal-and-discussion-phase)
 
