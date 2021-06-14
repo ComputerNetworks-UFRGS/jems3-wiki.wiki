@@ -32,7 +32,7 @@ Questions can be added, modified, or removed from the review form. Alternatively
 The average and weight of the ith review are given by:
 
 * average(i) = sum(score(j)/max_score * weight_question(j) * 10, where j: {1..M}, and M is the number of questions that have a score in review i
-* weight(i) = sum(score(j)/max_score * global_weight_question(j), where j: {1..M}, and M is the number of questions that have a score of review i
+* weight(i) = sum(score(j)/max_score * global_weight_question(j), where j: {1..M}, and M is the number of questions that have a score in review i
 
 The variables weight_question(j) and global_weight_question(j) are defined in the review form for each question.
 
