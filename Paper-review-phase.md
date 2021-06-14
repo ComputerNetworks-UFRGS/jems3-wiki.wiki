@@ -104,9 +104,12 @@ Reviews can be assigned to reviewers in _Reviews -> Assignment Suggestions_. JEM
 * the reviewer is not one of the paper's authors
 * the reviewer is not on the conflict list of any of the paper's authors
 
-You have the option to refine the suggestions made by JEMS by manually selecting th
+![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/wiki/image_16.png)
 
-JEMS has its own assignment suggestions
+You have the option to refine the suggestions made by JEMS by manually selecting the reviewers for each paper. After making the changes click on "SAVE".
+
+![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/wiki/image_17.png)
+
 6. Notify reviewers
 
 
