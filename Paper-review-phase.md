@@ -96,6 +96,17 @@ TPC member can claim submissions with status 'PENDING'.
 * DISCUSSION MESSAGE: allows the configuration of the discussion period.
 
 5. Assign reviews to the TPC members
+
+Reviews can be assigned to reviewers in _Reviews -> Assignment Suggestions_. JEMS has its own assignment suggestion algorithm that that considers some conditions, including:
+
+* the reviewer (TPC member) had bidden/claimed the paper
+* the paper is not yet assigned to the reviewer
+* the reviewer is not one of the paper's authors
+* the reviewer is not on the conflict list of any of the paper's authors
+
+You have the option to refine the suggestions made by JEMS by manually selecting th
+
+JEMS has its own assignment suggestions
 6. Notify reviewers
 
 
