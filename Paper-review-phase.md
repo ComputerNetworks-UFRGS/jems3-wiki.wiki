@@ -112,7 +112,7 @@ You have the option to refine the suggestions made by JEMS by manually selecting
 
 6. Notify reviewers
 
-Once reviews are assigned, reviewers have to be notified about them. To notify reviewers, go to _Reviews > Notify Reviewers_. JEMS lists reviewers that were assigned but not yet notified. Reviewers that assigned to review papers that are (co) authored by the TPC chair are shown as "Anonymous reviewer". The notification uses the templates previously defined in step 1.
+Once reviews are assigned, reviewers have to be notified about them. To notify reviewers, go to _Reviews > Notify Reviewers_. JEMS lists reviewers that were assigned but not yet notified. Reviewers that assigned to review papers that are (co) authored by the TPC chair are shown as "Anonymous reviewer". Notification emails are generated using the templates previously defined in step 1. To notify the reviewers click on _Notify reviewers_. Each reviewer on the list will receive an email generated according to the template.
 
 ![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/wiki/image_18.png) 
 
