@@ -27,4 +27,4 @@ Here, you can define the period (start and end) of the Discussion phase.
 
 ![](assets/images/image_7.png)
 
-Next phase: Paper Selection and Notification phase
+Next phase: **[Paper Selection and Notification phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Paper-Selection-and-Notification-phase)**
