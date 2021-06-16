@@ -2,27 +2,27 @@ The paper submission phase has the following configuration steps:
 
 1. Adjust the e-mail templates that are related to the review phase. Go to _Settings > Email Templates_. There are 11 templates that can be configured. Some of them are shown in the figure.
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/wiki/image_10.png)
+![](images/image_10.png)
 
 2. Add or invite TPC members
 
 TPC members can be invited or added directly to the TPC list. To add a member to the TPC go to _People > TPC Members_ and search for members that are already registered in JEMS. Optionally, a new user can be created and added to the TPC.
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/wiki/image_11.png)
+![](images/image_11.png)
 
 Alternatively, TPC members can be added to an invitation list. To do so, search for existing users using the corresponding search bar (or create a new user). An invitation list can also be inherited from another event.
 
 After defining the invitation list, select the members that will receive the invitation e-mail and click on "Send" as shown in the figure.
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/wiki/image_12.png)
+![](images/image_12.png)
 
 3. Configure the review form
 
 The review form can be accessed in _Settings > Review form_. To edit the review form click on "Edit".
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/wiki/image_13.png)
+![](images/image_13.png)
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/wiki/image_14.png)
+![](images/image_14.png)
  
 Questions can be added, modified, or removed from the review form. Alternatively, you can import questions from other events. Questions can be defined using three different formats: checkbox, radio buttons, or text. For checkbox and radio buttons you must define two parameters: a Global Weight and a Weight. The sum of all (global) weights should be either 1 (one) or 0 (zero). These weights are used to calculate the average and the global (weighted) average of the paper, which, in turn, can be used to rank the papers. The average and global average of a paper are calculated as follows:
 
@@ -82,7 +82,7 @@ In the example, Reviewer 1 gave the lowest score but this review has the lowest 
 
 The review can configured in _Reviews > Configuration_.
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/wiki/image_15.png)
+![](images/image_15.png)
 
 * DEADLINE: expected date for reviews to be submitted.
 * BLOCK REVIEW, REVIEWERS CANNOT EDIT REVIEW: allows the blocking/unblocking of reviews.
@@ -104,17 +104,17 @@ Reviews can be assigned to reviewers in _Reviews -> Assignment Suggestions_. JEM
 * the reviewer is not one of the paper's authors
 * the reviewer is not on the conflict list of any of the paper's authors
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/wiki/image_16.png)
+![](images/image_16.png)
 
 You have the option to refine the suggestions made by JEMS by manually selecting the reviewers for each paper. After making the changes click on "SAVE".
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/wiki/image_17.png)
+![](images/image_17.png)
 
 6. Notify reviewers
 
 Once reviews are assigned, reviewers have to be notified about them. To notify reviewers, go to _Reviews > Notify Reviewers_. JEMS lists reviewers that were assigned but not yet notified. Reviewers that assigned to review papers that are (co) authored by the TPC chair are shown as "Anonymous reviewer". Notification emails are generated using the templates previously defined in step 1. To notify the reviewers click on _Notify reviewers_. Each reviewer on the list will receive an email generated according to the template.
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/wiki/image_18.png) 
+![](images/image_18.png) 
 
 Reviewers can also be notified for reviews that are pending, i.e., unfinished but within the deadline, or for late reviews. 
 

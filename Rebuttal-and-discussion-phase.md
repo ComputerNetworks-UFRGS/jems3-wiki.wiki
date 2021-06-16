@@ -25,6 +25,6 @@ To enable the Discussion, just go to:
 
 Here, you can define the period (start and end) of the Discussion phase.
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/wiki/image_7.png)
+![](images/image_7.png)
 
 Next phase: [Paper Selection and Notification phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Paper-selection-and-notification-phase)
