@@ -25,6 +25,6 @@ To enable the Discussion, just go to:
 
 Here, you can define the period (start and end) of the Discussion phase.
 
-![](images/image_7.png)
+![](assets/images/image_7.png)
 
 Next phase: Paper Selection and Notification phase

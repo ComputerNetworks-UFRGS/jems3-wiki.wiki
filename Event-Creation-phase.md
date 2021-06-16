@@ -2,11 +2,11 @@ To create a new event on JEMS3, do the following:
 
 1. Request a new event accessing _Events I'm Chairing > Request New Event_;
 
-![](images/image_1.png)
+![](assets/images/image_1.png)
 
 2. Fill all the required fields with information regarding your event and click on Submit;
 
-![](images/image_2.png)
+![](assets/images/image_2.png)
 
 Once accepted, your event will appear in the Chairing section of the _Events I'm Chairing_ menu.
 
