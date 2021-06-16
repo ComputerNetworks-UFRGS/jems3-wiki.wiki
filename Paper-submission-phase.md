@@ -14,4 +14,4 @@ There are 5 e-mail templates that can be configured (see the figure below).
 ![](images/image_5.png)
 ![](images/image_6.png)
 
-Next phase: [Paper Review phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Paper-review-phase)
+Next phase: Paper Review phase

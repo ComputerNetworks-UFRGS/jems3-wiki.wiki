@@ -19,3 +19,5 @@ The second step is identical to the first one, except that the (e) condition obs
 The thirth step is identical to the first one, expect that it does not have the (a) condition, i.e. it is based only on the reviewer topics of interests, instead of being based on the reviewer bids/claims.
 
 The fourth and final step is identical to the thirth one, except that the (e) condition observers that the reviewer is not reviewing more the mMax papers, instead of mMin papers from step tree.
+
+Next phase: Rebuttal and Discussion phase

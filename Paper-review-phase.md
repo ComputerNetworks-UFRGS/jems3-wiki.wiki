@@ -97,7 +97,7 @@ TPC member can claim submissions with status 'PENDING'.
 
 5. Assign reviews to the TPC members
 
-Reviews can be assigned to reviewers in _Reviews -> Assignment Suggestions_. JEMS has its own assignment suggestion [algorithm](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Reviewer-assignment-suggestions) that that considers some conditions, including:
+Reviews can be assigned to reviewers in _Reviews -> Assignment Suggestions_. JEMS has its own assignment suggestion algorithm(Check Reviewer Assignment Suggestion) that that considers some conditions, including:
 
 * the reviewer (TPC member) had bidden/claimed the paper
 * the paper is not yet assigned to the reviewer
@@ -118,4 +118,4 @@ Once reviews are assigned, reviewers have to be notified about them. To notify r
 
 Reviewers can also be notified for reviews that are pending, i.e., unfinished but within the deadline, or for late reviews. 
 
-Next phase: [Rebuttal and Discussion phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Rebuttal-and-discussion-phase)
+Next phase: Reviewer Assignment Suggestions
