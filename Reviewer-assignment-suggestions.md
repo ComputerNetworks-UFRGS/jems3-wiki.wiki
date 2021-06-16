@@ -20,4 +20,4 @@ The thirth step is identical to the first one, expect that it does not have the 
 
 The fourth and final step is identical to the thirth one, except that the (e) condition observers that the reviewer is not reviewing more the mMax papers, instead of mMin papers from step tree.
 
-Next phase: **[Rebuttal and Discussion phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Rebuttal-and-Discussion-phase)**
+Next phase: **[Rebuttal and Discussion phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Rebuttal-and-discussion-phase)**
