@@ -97,7 +97,7 @@ TPC member can claim submissions with status 'PENDING'.
 
 5. Assign reviews to the TPC members
 
-Reviews can be assigned to reviewers in _Reviews -> Assignment Suggestions_. JEMS has its own assignment suggestion [algorithm](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Reviewer-Assignment-Suggestions) that considers some conditions, including:
+Reviews can be assigned to reviewers in _Reviews -> Assignment Suggestions_. JEMS has its own assignment suggestion [algorithm](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Reviewer-assignment-suggestions) that considers some conditions, including:
 
 * the reviewer (TPC member) had bidden/claimed the paper
 * the paper is not yet assigned to the reviewer
