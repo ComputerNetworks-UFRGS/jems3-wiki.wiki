@@ -1,4 +1,4 @@
-The paper submission phase has the following configuration steps: 
+The paper review phase has the following configuration steps: 
 
 1. Adjust the e-mail templates that are related to the review phase. Go to _Settings > Email Templates_. There are 11 templates that can be configured. Some of them are shown in the figure.
 
@@ -116,6 +116,8 @@ Once reviews are assigned, reviewers have to be notified about them. To notify r
 
 ![](assets/images/image_18.png) 
 
-Reviewers can also be notified for reviews that are pending, i.e., unfinished but within the deadline, or for late reviews. 
+Reviewers can also be notified for reviews that are pending, i.e., unfinished but within the deadline, or for late reviews. Also, the reviewing process can be followed using the functions _Review > Review status by submission_ (Figure below) and _Review > Review status by user_:
+
+<image_14>
 
 Next phase: **[Rebuttal and Discussion phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Rebuttal-and-discussion-phase)**
