@@ -118,6 +118,6 @@ Once reviews are assigned, reviewers have to be notified about them. To notify r
 
 Reviewers can also be notified for reviews that are pending, i.e., unfinished but within the deadline, or for late reviews. Also, the reviewing process can be followed using the functions _Review > Review status by submission_ (Figure below) and _Review > Review status by user_:
 
-<image_14>
+![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/image_14.png)
 
 Next phase: **[Rebuttal and Discussion phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Rebuttal-and-discussion-phase)**
