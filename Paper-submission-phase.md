@@ -9,7 +9,7 @@ After accessing your event at the Events I'm Chairing menu, you can edit the bas
 ![](assets/images/image_4.png)
 
 3. Adjust the email templates in _Configuration > Email Templates_;
-There are 5 e-mail templates that can be configured (see the figure below).
+There are many e-mail templates that can be configured in the drop-down menu (see the figure below).
 
 ![](assets/images/image_5.png)
 ![](assets/images/image_6.png)
