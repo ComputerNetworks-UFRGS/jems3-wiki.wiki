@@ -8,9 +8,9 @@ After accessing your event at the Events I'm Chairing menu, you can edit the bas
 
 ![](assets/images/image_4.png)
 
-You can also inherit tracks from other events:
+You can also inherit tracks from other events by selecting the event in the drop-down menu and then choosing the tracks:
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/tree/development/src/assets/images/image_10.png)
+<image_10.png>
 
 3. Adjust the email templates in _Configuration > Email Templates_;
 There are many e-mail templates that can be configured in the drop-down menu (see the figure below).
