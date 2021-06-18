@@ -17,5 +17,3 @@ To notify articles of different tracks or categories, you can do the following w
 4. Select the type of e-mail from the list;
 5. Update the template and go back to Notify Authors menu;
 6. Click on "Notify Authors".
-
-Another option would be to use the variables in the email template to indicate if it is "article/poster" but in that case, the messages would have to be virtually identical where only one phrase such as "your submission was accepted as $trackname/$categoryname" could be used.
