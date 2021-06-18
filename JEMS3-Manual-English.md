@@ -8,8 +8,6 @@ Most of the scientific events go through the following phases: (i) _event creati
 
 **[Paper Review phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Paper-review-phase)**
 
-**[Reviewer Assignment Suggestions](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Reviewer-assignment-suggestions)**
-
 **[Rebuttal and Discussion phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Rebuttal-and-discussion-phase)**
 
 **[Paper Selection and Notification phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Paper-selection-and-notification-phase)**
