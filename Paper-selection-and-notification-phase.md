@@ -17,3 +17,5 @@ To notify articles of different tracks or categories, you can do the following w
 4. Select the type of e-mail from the list;
 5. Update the template and go back to Notify Authors menu;
 6. Click on "Notify Authors".
+
+After being notified, authors can access the comments and final status of the submission.
