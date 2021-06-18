@@ -28,6 +28,10 @@ There are many e-mail templates that can be configured in the drop-down menu (se
 ![](assets/images/image_5.png)
 ![](assets/images/image_6.png)
 
-Users can be included/removed from the CC list in every e-mail template. Users in the Chair list are included as CC automaticaly.
+Users can be included/removed from the CC list in every e-mail template. Users in the Chair list are included as CC automatically.
+
+4. You can also configure the Submission Form, the set of questions that are requested from reviewers to fill during their revision. Chair can import submission forms from other events or created their own. Questions can have three types: checkbox, radio and text. There is also options to make questions mandatory and hide them from authors.
+
+<image_15>
 
 Next phase: **[Paper Review phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Paper-review-phase)**
