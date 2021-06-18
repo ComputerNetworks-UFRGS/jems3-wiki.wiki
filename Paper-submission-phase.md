@@ -4,7 +4,7 @@ After accessing your event at the Events I'm Chairing menu, you can edit the bas
 
 <image_11>
 
-NOTE: only topics can be selected for submission.
+NOTE: only topics can be selected for submission (categories cannOt be selected).
 
 2. Configure the tracks and dates in _Configuration > Event Tracks_;
 
@@ -33,5 +33,7 @@ Users can be included/removed from the CC list in every e-mail template. Users i
 4. You can also configure the Submission Form, the set of questions that are requested from reviewers to fill during their revision. Chair can import submission forms from other events or created their own. Questions can have three types: checkbox, radio and text. There is also options to make questions mandatory and hide them from authors.
 
 <image_15>
+
+NOTE: Topics can influence other steps related to articles' attribution to reviewers. For instance, Assignment Suggestions and Bid Papers to Review will consider the topics defined.
 
 Next phase: **[Paper Review phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Paper-review-phase)**
