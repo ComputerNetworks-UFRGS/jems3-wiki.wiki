@@ -1,6 +1,6 @@
 After accessing your event at the Events I'm Chairing menu, you can edit the basic required configuration to open the paper submission. To do so, click on Manage Event and follow the required steps below:
 
-1. Define the topics of the conference in _Configuration > Event Topics_. You can define categories, and in each category different topics;
+1. Define the topics of the conference in _Settings > Event Topics_. You can define categories, and in each category different topics;
 
 ![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/image_11.png)
 
