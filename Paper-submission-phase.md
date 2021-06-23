@@ -1,22 +1,32 @@
-After accessing your event at the Events I'm Chairing menu, you can edit the basic required configuration to open the paper submission. To do so, click on Manage Event and follow the required steps below:
+After accessing your event at the Events I'm Chairing menu, you can edit the basic required configuration to open the paper submission. To do so, click on "Administrate Event" and follow the required steps below:
 
-1. Define the topics of the conference in _Settings > Event Topics_. You can define categories, and in each category different topics;
+1. Define the topics of the conference in _Settings > Event Topics_. You can define categories, and in each category different topics. Categories can be seen as _parent_ topics and can be created by adding a new topic and leaving the _Category_ field blank. Topics are created similarly, but a category should be select in the _Category_ field. Click on "Save" to save the topics.
 
 ![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/image_11.png)
 
-NOTE: only topics can be selected for submission (categories cannOt be selected).
+NOTE: only topics can be selected for submission (categories cannot be selected).
 
-2. Configure the tracks and dates in _Configuration > Event Tracks_;
+You can also inherit topics from other events by selecting the event in the drop-down menu and then choosing the desired topics.
+
+<image>
+
+2. Configure the tracks and dates in _Settings > Event Tracks_
+
+To add a new track, click on "Add".
+
+<image>
+
+In the next screen you can define the name of the track and the "Open At" and "Close At" dates. These dates define the period that the track allows registry and editing (information, not files) of submissions. After filling the information click on "Save Track".
 
 ![](assets/images/image_4.png)
 
-You can also inherit tracks from other events by selecting the event in the drop-down menu and then choosing the tracks. "Open" and "Close" values define the period that the Track allows registry and editing (information, not files) of submissions:
-
 ![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/image_10.png)
 
-Also, you can configure the information of each Track File, defining name, file format (PDF, DOC, HTML, among others), the maximum number of pages, maximum file size, open and close period - "open" indicates when the track file will be visible to authors while "close" defines the submission deadline for that track file:
+Next, you can define the _Track Files_ that will enable authors to submit files for the corresponding track. To configure the information of each Track File, defining name, file format (PDF, DOC, HTML, among others), the maximum number of pages, maximum file size, opening and closing period - "Open At" indicates when the track file will be visible to authors while "close" defines the submission deadline for that track file:
 
 ![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/image_12.png)
+
+You can add many track files as you want or delete track files. After done, click on "Save Track Files".
 
 Finally, chairs can create checklists for each track, defining for whom it will be visible and modifiable:
 
