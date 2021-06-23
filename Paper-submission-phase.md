@@ -37,7 +37,7 @@ Finally, chairs can create checklists for each track, defining for whom it will 
 
 ![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_10.png)
 
-3. Adjust the email templates in _Settings > Email Templates_
+3. Adjust the email templates in _Settings > Email Templates_:
 
 There are many e-mail templates that can be configured in the drop-down menu. Some of them are shown in the figure.
 
@@ -49,7 +49,7 @@ The email template used to inform authors that a submission was created is show 
 
 Users can be included/removed from the CC list in each e-mail template. Users in the Chair list are included as CC automatically.
 
-4. Configure the submission form in _Settings > Submission Form_
+4. Configure the submission form in _Settings > Submission Form_:
 
 Optionally, you can create a submission form to gather additional information of the submission. The submission form can imported from other events or created from scratch. Questions can have three types: checkbox, radio and text. There are also options to make questions mandatory and/or to hide them from authors.
 
