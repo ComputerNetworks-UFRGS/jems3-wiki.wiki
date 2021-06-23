@@ -4,9 +4,6 @@ After accessing your event at the Events I'm Chairing menu, you can edit the bas
 
 You can define categories, and in each category different topics. Categories can be seen as _parent_ topics and can be created by adding a new topic and leaving the _Category_ field blank. Topics are created similarly, but a category should be select in the _Category_ field. Click on "Save" to save the topics.
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_5.png)
-
-
 ![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_4.png)
 
 NOTE: only topics can be selected for submission (categories cannot be selected).
