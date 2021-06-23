@@ -1,30 +1,36 @@
-The paper review phase has the following configuration steps: 
+The paper review phase has the following configuration steps:
 
-1. Adjust the e-mail templates that are related to the review phase. Go to _Settings > Email Templates_. There are 11 templates that can be configured. Some of them are shown in the figure.
+1. Configure the review:
 
-![](assets/images/image_10.png)
+The review can configured in _Reviews > Configuration_.
 
-2. Add or invite TPC members
+![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_14.png)
+![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_15.png)
 
-TPC members can be invited or added directly to the TPC list. To add a member to the TPC go to _People > TPC Members_ and search for members that are already registered in JEMS. Optionally, a new user can be created and added to the TPC.
+* DEADLINE: expected date for reviews to be submitted.
+* BLOCK REVIEW, REVIEWERS CANNOT EDIT REVIEW: allows the blocking/unblocking of reviews.
+* ANONYMOUS: controls if a TPC member/editor can view the identities of the other reviewers of a paper. By default, if the TPC chair is an author of a paper, the identities of the reviewers are anonymized.
+* VISUALIZATION: controls if a TPC member/editor can view only his/her own reviews, the reviews he/she assigned to others, or all reviews. It is also possible to allow authors to view the reviews. This is important in the case the event has a rebuttal phase.
+* ASSIGN AND CLAIM OF SUBMISSION: controls if the TPC member/editor can assign reviews to reviewers that are not TPC Members and if 
+TPC member can claim submissions with status 'PENDING'.
+* REVIEW CONFLICT RESOLUTION: based on the reviews, JEMS calculates the _span_ of a paper. The span is the difference between the highest and the lowest score of a paper. A large span means there is a conflict. It is possible to define two span limits (A and B). Span values between span limits A and B means conflict. Span values greater than B means serious conflict.
+* REVIEW PROCESS: defines the number of reviews required by paper and the number of reviews each TPC member should complete.
+* REBUTTAL: allows the configuration of the rebuttal period.
+* DISCUSSION MESSAGE: allows the configuration of the discussion period.
 
-![](assets/images/image_11.png)
+After done, click on "Save".
 
-Alternatively, TPC members can be added to an invitation list. To do so, search for existing users using the corresponding search bar (or create a new user). An invitation list can also be inherited from another event.
+2. Configure the review form:
 
-After defining the invitation list, select the members that will receive the invitation e-mail and click on "Send" as shown in the figure.
+The review form can be accessed in _Settings > Review form_. 
 
-![](assets/images/image_12.png)
-
-3. Configure the review form
-
-The review form can be accessed in _Settings > Review form_. To edit the review form click on "Edit".
-
-![](assets/images/image_13.png)
-
-![](assets/images/image_14.png)
+![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_16.png)
  
-Questions can be added, modified, or removed from the review form. Alternatively, you can import questions from other events. Questions can be defined using three different formats: checkbox, radio buttons, or text. For checkbox and radio buttons you must define two parameters: a Global Weight and a Weight. The sum of all (global) weights should be either 1 (one) or 0 (zero). These weights are used to calculate the average and the global (weighted) average of the paper, which, in turn, can be used to rank the papers. The average and global average of a paper are calculated as follows:
+Questions can be added, modified, or removed from the review form. Alternatively, you can import questions from other events. Questions can be defined using three different formats: checkbox, radio buttons, or text.
+
+![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_17.png)
+
+For checkbox and radio buttons you must define two parameters: a Global Weight and a Weight. The sum of all (global) weights should be either 1 (one) or 0 (zero). These weights are used to calculate the average and the global (weighted) average of the paper, which, in turn, can be used to rank the papers. The average and global average of a paper are calculated as follows:
 
 * Average (Avg) = sum(average(i))/N, where i: {1..N}, and N is the number of reviews of the paper
 * Global Average (GAvg) = sum(average(i)*weight(i))/sum(weight(i)), where i: {1..N}, and N is the number of reviews of the paper
@@ -78,24 +84,26 @@ GAvg = (8 * 0.6 + 10 * 1.0 + 10 * 1.0) / (0.6 + 1.0 + 1.0) = 9.53
 
 In the example, Reviewer 1 gave the lowest score but this review has the lowest influence in the Global Average of the paper since the score for the question 3 (Confidence in the evaluation) is lower than the other two reviewers.
 
-4. Configure the review
+After editing the review form, click on "Save Form" to save the changes.
 
-The review can configured in _Reviews > Configuration_.
+3. Adjust the e-mail templates that are related to the review phase. Go to _Settings > Email Templates_. There are 11 templates that can be configured. Some of them are shown in the figure:
 
-![](assets/images/image_15.png)
+![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_18.png)
 
-* DEADLINE: expected date for reviews to be submitted.
-* BLOCK REVIEW, REVIEWERS CANNOT EDIT REVIEW: allows the blocking/unblocking of reviews.
-* ANONYMOUS: controls if a TPC member/editor can view the identities of the other reviewers of a paper. By default, if the TPC chair is an author of a paper, the identities of the reviewers are anonymized.
-* VISUALIZATION: controls if a TPC member/editor can view only his/her own reviews, the reviews he/she assigned to others, or all reviews. It is also possible to allow authors to view the reviews. This is important in the case the event has a rebuttal phase.
-* ASSIGN AND CLAIM OF SUBMISSION: controls if the TPC member/editor can assign reviews to reviewers that are not TPC Members and if 
-TPC member can claim submissions with status 'PENDING'.
-* REVIEW CONFLICT RESOLUTION: based on the reviews, JEMS calculates the _span_ of a paper. The span is the difference between the highest and the lowest score of a paper. A large span means there is a conflict. It is possible to define two span limits (A and B). Span values between span limits A and B means conflict. Span values greater than B means serious conflict.
-* REVIEW PROCESS: defines the number of reviews required by paper and the number of reviews each TPC member should complete.
-* REBUTTAL: allows the configuration of the rebuttal period.
-* DISCUSSION MESSAGE: allows the configuration of the discussion period.
+4. Add or invite TPC members:
 
-5. Assign reviews to the TPC members
+TPC members can be invited or added directly to the TPC list. To add a member to the TPC go to _People > TPC Members_ and search for members that are already registered in JEMS. Optionally, a new user can be created and added to the TPC.
+
+![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_19.png)
+
+Alternatively, TPC members can be added to an invitation list. To do so, search for existing users using the corresponding search bar (or create a new user). An invitation list can also be inherited from another event.
+
+After defining the invitation list, select the members that will receive the invitation e-mail and click on "Send" as shown in the figure.
+
+![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_20.png)
+
+
+5. Assign reviews to the TPC members:
 
 Reviews can be assigned to reviewers in _Reviews -> Assignment Suggestions_. JEMS has its own assignment suggestion [algorithm](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Reviewer-assignment-suggestions) that considers some conditions, including:
 
