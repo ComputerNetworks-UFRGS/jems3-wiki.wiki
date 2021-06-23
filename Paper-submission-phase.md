@@ -24,13 +24,13 @@ In the next screen you can define the name of the track and the "Open At" and "C
 
 ![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_8.png)
 
-Next, you can define the _Track Files_ that will enable authors to submit files for the corresponding track. You can configure the information of each Track File, defining name, file format (PDF, DOC, HTML, among others), the maximum number of pages, maximum file size, opening and closing period - "Open At" indicates when the track file will be visible to authors while "Close At" defines the submission deadline for that track file:
+Next, you can define the _Track Files_ that will enable authors to submit files for the corresponding track. You can configure the information of each Track File, defining name, file format (PDF, DOC, HTML, among others), the maximum number of pages, maximum file size, opening and closing period - "Open At" indicates when the track file will be visible to authors while "Close At" defines the submission deadline for that track file.
 
 ![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_9.png)
 
 You can add many track files as you want (e.g. one for the regular submission and one for the Camera-Ready version) or delete track files. After done, click on "Save Track Files".
 
-Finally, chairs can create checklists for each track, defining for whom it will be visible and modifiable:
+Finally, chairs can create checklists for each track, defining for whom it will be visible and modifiable.
 
 ![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_10.png)
 
