@@ -35,7 +35,7 @@ For checkbox and radio buttons you must define two parameters: a Global Weight a
 * Average (Avg) = sum(average(i))/N, where i: {1..N}, and N is the number of reviews of the paper
 * Global Average (GAvg) = sum(average(i)*weight(i))/sum(weight(i)), where i: {1..N}, and N is the number of reviews of the paper
 
-The average and weight of the ith review are given by:
+The average and weight of the i'th review are given by:
 
 * average(i) = sum(score(j)/max_score * weight_question(j) * 10, where j: {1..M}, and M is the number of questions that have a score in review i
 * weight(i) = sum(score(j)/max_score * global_weight_question(j), where j: {1..M}, and M is the number of questions that have a score in review i
