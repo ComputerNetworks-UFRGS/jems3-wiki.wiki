@@ -46,21 +46,19 @@ Example:
 
 Suppose the review form has 3 questions configured as follows:
 
-1 - ORIGINALITY: 1 ~ 5 , Weight 0.5, Global Weight 0.0
-
-2 - RECOMMENDATION: 1 ~ 5 , Weight 0.5, Global Weight 0.0
-
-3 - CONFIDENCE IN THE EVALUATION: 1 ~ 5 , Weight 0.0, Global Weight 1.0
+Number  | Question       | Scores | Weight | Global Weight
+------- | -------------- | ------ | ------ | ------------- 
+1       | ORIGINALITY    | 1-5    | 0.5    | 0.0
+2       | RECOMMENDATION | 1-5    | 0.5    | 0.0
+3       | CONFIDENCE     | 1-5    | 0.0    | 1.0
 
 And the reviews are filled as follows:
 
-**Questions  | 1 | 2 | 3 |**
-
-Reviewer 1 | 4 | 4 | 3 |
-
-Reviewer 2 | 5 | 5 | 5 |
-
-Reviewer 3 | 5 | 5 | 5 |
+Questions  | 1 | 2 | 3
+---------- | - | - | - 
+Reviewer 1 | 4 | 4 | 3
+Reviewer 2 | 5 | 5 | 5
+Reviewer 3 | 5 | 5 | 5
 
 The average and weight of each review is calculated by:
 
@@ -76,13 +74,19 @@ weight(2) = (5/5 * 0.0 + 5/5 * 0.0 + 5/5 * 1.0) = 1.0
 
 weight(3) = (5/5 * 0.0 + 5/5 * 0.0 + 5/5 * 1.0) = 1.0
 
+Review | Average | Weight
+-------| ------- | ------
+1      | 8       | 0.6
+2      | 10      | 1.0 
+3      | 10      | 1.0
+
 Therefore,
 
 Avg = (8 + 10 + 10) / 3 = 9.33
 
 GAvg = (8 * 0.6 + 10 * 1.0 + 10 * 1.0) / (0.6 + 1.0 + 1.0) = 9.53
 
-In the example, Reviewer 1 gave the lowest score but this review has the lowest influence in the Global Average of the paper since the score for the question 3 (Confidence in the evaluation) is lower than the other two reviewers.
+In the example, Reviewer 1 gave the lowest score but this review has the lowest influence in the Global Average of the paper since the score for the question 3 (Confidence) is lower than the other two reviewers.
 
 After editing the review form, click on "Save Form" to save the changes.
 
