@@ -4,8 +4,8 @@ The paper review phase has the following configuration steps:
 
 The review can configured in _Reviews > Configuration_.
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_14.png)
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_15.png)
+![](images/jems_14.png)
+![](images/jems_15.png)
 
 * DEADLINE: expected date for reviews to be submitted.
 * BLOCK REVIEW, REVIEWERS CANNOT EDIT REVIEW: allows the blocking/unblocking of reviews.
@@ -24,11 +24,11 @@ After done, click on "Save".
 
 The review form can be accessed in _Settings > Review form_. 
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_16.png)
+![](images/jems_16.png)
  
 Questions can be added, modified, or removed from the review form. Alternatively, you can import questions from other events. Questions can be defined using three different formats: checkbox, radio buttons, or text.
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_17.png)
+![](images/jems_17.png)
 
 For checkbox and radio buttons you must define two parameters: a Global Weight and a Weight. The sum of all (global) weights should be either 1 (one) or 0 (zero). These weights are used to calculate the average and the global (weighted) average of the paper, which, in turn, can be used to rank the papers. The average and global average of a paper are calculated as follows:
 
@@ -92,26 +92,26 @@ After editing the review form, click on "Save Form" to save the changes.
 
 3. Adjust the e-mail templates that are related to the review phase. Go to _Settings > Email Templates_. There are 11 templates that can be configured. Some of them are shown in the figure:
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_18.png)
+![](images/jems_18.png)
 
 4. Add or invite TPC members:
 
 TPC members can be invited or added directly to the TPC list. To add a member to the TPC go to _People > TPC Members_ and search for members that are already registered in JEMS. Optionally, a new user can be created and added to the TPC.
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_19.png)
+![](images/jems_19.png)
 
 Alternatively, TPC members can be added to an invitation list. To do so, search for existing users using the corresponding search bar (or create a new user). An invitation list can also be inherited from another event.
 
 After defining the invitation list, select the members that will receive the invitation e-mail and click on "Send" as shown in the figure.
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_20.png)
+![](images/jems_20.png)
 
 
 5. Assign reviews to the TPC members:
 
 Reviews can be assigned to reviewers in _Reviews -> Assignment Suggestions_. You can select the track, a group of papers (or all papers), and a group of TPC members (or all members). You can also indicate high (or low) _affinity_ values to increase (or decrease) the chances of a suggestion to be made based on the match between the reviewer's topics of interests and the topics defined in the submissions. To generate an assignment suggestion, click on "Generate Suggestion".
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_21.png)
+![](images/jems_21.png)
 
 JEMS has its own assignment suggestion [algorithm](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Reviewer-assignment-suggestions) that considers some conditions, including:
 
@@ -120,22 +120,22 @@ JEMS has its own assignment suggestion [algorithm](https://github.com/ComputerNe
 * the reviewer is not one of the paper's authors
 * the reviewer is not on the conflict list of any of the paper's authors
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_22.png)
+![](images/jems_22.png)
 
 You have the option to refine the suggestions made by JEMS by manually selecting the reviewers for each paper. After making the changes click on "SAVE".
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_23.png)
+![](images/jems_23.png)
 
 6. Notify reviewers
 
 Once reviews are assigned, reviewers have to be notified about them. To notify reviewers, go to _Reviews > Notify Reviewers_. JEMS lists reviewers that were assigned but not yet notified. Reviewers that assigned to review papers that are (co) authored by the TPC chair are shown as "Anonymous reviewer". Notification emails are generated using the templates previously defined in step 3. To notify the reviewers click on _Notify reviewers_. Each reviewer on the list will receive an email generated according to the template.
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_24.png)
+![](images/jems_24.png)
 
 Reviewers can also be notified for reviews that are pending, i.e., unfinished but within the deadline, or for late reviews. Also, the reviewing process can be followed using the functions _Review > Review status by submission_ and _Review > Review status by user_:
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_25.png)
+![](images/jems_25.png)
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_26.png)
+![](images/jems_26.png)
 
 Next phase: **[Rebuttal and Discussion phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Rebuttal-and-discussion-phase)**

@@ -19,7 +19,7 @@ To enable the Rebuttal and the Discussion, just go to:
 
 You can enable the Rebuttal/Discussion option and set the period (start and end) for the rebuttal/discussion.
 
-![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_27.png)
+![](images/jems_27.png)
 
 It is also possible to enable authors to view the reviews in _Reviews > Configuration > Visualization > Authors can view reviews_
 
