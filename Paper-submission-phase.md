@@ -16,7 +16,7 @@ NOTE: TPC members (reviewers) can select their topics of interest. The topics of
 
 2. Configure the tracks and dates in _Settings > Event Tracks_:
 
-A track define a set of papers grouped according to a criteria. An event can have multiple tracks. For example, a event can include a main track, a poster track, a demo track, a workshop track and so on. To add a new track, click on "Add".
+A track define a set of papers grouped according to a criteria. An event can have multiple tracks. For example, an event can have a main track, a poster track, a demo track, a workshop track and so on. To add a new track, click on "Add".
 
 ![](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/blob/development/src/assets/images/jems_7.png)
 
