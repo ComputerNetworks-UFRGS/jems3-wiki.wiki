@@ -53,4 +53,4 @@ Optionally, you can create a submission form to gather additional information of
 ![](images/jems_13.png)
 
 
-Next phase: **[Paper Review phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Paper-review-phase)**
+Next phase: **[Paper Review phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Paper-Review)**

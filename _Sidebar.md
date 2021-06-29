@@ -1,8 +1,8 @@
 **JEMS3 Documentation Home**
 
-** [[Home]] **
+**[[Home]]**
 
-** Index **
+**Index**
 
 **Authors**
 
@@ -10,43 +10,13 @@
 
 **[[TPC Chairs]]**
 
+* [[Event Creation]]
+* [[Paper Submission]]
+* [[Paper Review]]
+* [[Rebuttal and Discussion Phase]]
+* [[Selection Phase]]
+* [[TPC Chair Additional Information]]
+
 **Publication Chair**
 
 **Session Chair**
-
-<!-- 
-* [[Install]]
-* [[Start]]
-* [[FAQ|Frequently-asked-questions]]
-* [[Configuration]]
-* [[Commands|Command-reference]]
-* [[Permissions]]
-
-**[[Skills]]**
-
-* [[Acrobatics]]
-* [[Alchemy]]
-* [[Archery]]
-* [[Axes]]
-* [[Excavation]]
-* [[Fishing]]
-* [[Herbalism]]
-* [[Mining]]
-* [[Repair]]
-* [[Mining]]
-* [[Swords]]
-* [[Taming]]
-* [[Unarmed]]
-* [[Woodcutting]]
-
-**Child Skills**
-* [[Salvage]] **-new-**
-* [[Smelting]]
-
-**Other**
-
-* [[Diminished Returns|Diminished-Returns]]
-* [[Party]]
-* [[Chimaera Wing|Chimaera-Wing]]
-* [[Hardcore]]
-* [[Credits]] -->

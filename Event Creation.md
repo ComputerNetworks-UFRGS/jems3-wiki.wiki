@@ -12,4 +12,4 @@ Once accepted, your event will appear in the Chairing section of the _Events I'm
 
 ![](images/jems_3.png)
 
-Next phase: **[Paper Submission phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Paper-submission-phase)**
+Next phase: **[Paper Submission phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Paper-Submission)**
