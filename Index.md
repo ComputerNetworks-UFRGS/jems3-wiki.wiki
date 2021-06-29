@@ -11,8 +11,8 @@ ______________________
 
 **I Need Help**: If you are already a registered user and your event is available in JEMS choose one of the options bellow that represents your role on the event to access the help pages:
 
-- [Authors of papers](url): if you want information on how to submit your paper or upload your manuscript;
-- [Paper reviewer](url): if you want information on how to inform your topic of interests, how to see the papers assigned to you, or how to input your reviews;
-- [TPC chair](url): if you want information on the management of your conference;
-- [Publication chair](url): if you are responsible for printing and organizing the proceedings of an event and want to access accepted papers information and download the files;
-- [Session chair](url): if you are chairing a session in and event and want to access the manuscripts, author information, and reviews of the papers in your session.
+- [Authors of papers](Authors): if you want information on how to submit your paper or upload your manuscript;
+- [Paper reviewer](Reviewer): if you want information on how to inform your topic of interests, how to see the papers assigned to you, or how to input your reviews;
+- [[TPC Chairs]]: if you want information on the management of your conference;
+- [[Publication Chair]]: if you are responsible for printing and organizing the proceedings of an event and want to access accepted papers information and download the files;
+- [[Session Chair]]: if you are chairing a session in and event and want to access the manuscripts, author information, and reviews of the papers in your session.

@@ -9,14 +9,14 @@
 * [[Frequent Asked Questions]]
 * [[JEMS Administrators]]
 
-**Authors**
+**[[Authors]]**
 
 * [[]]
 * [[]]
 * [[]]
 * [[]]
 
-**Reviewer**
+**[[Reviewer]]**
 
 * [[]]
 * [[]]
@@ -32,14 +32,14 @@
 * [[Selection Phase]]
 * [[TPC Chair Additional Information]]
 
-**Publication Chair**
+**[[Publication Chair]]**
 
 * [[]]
 * [[]]
 * [[]]
 * [[]]
 
-**Session Chair**
+**[[Session Chair]]**
 
 * [[]]
 * [[]]
