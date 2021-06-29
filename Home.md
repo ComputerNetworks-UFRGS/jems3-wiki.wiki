@@ -2,6 +2,7 @@
 
 For acessing the application documentation, the provided sidebar in the right links to the different document sections (in english).
 
+The user shown documentation does not include this page and it's default page is the [[Index]].
 
 ## Como editar a documentação
 
