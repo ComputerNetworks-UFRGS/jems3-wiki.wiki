@@ -1,5 +1,20 @@
 **JEMS3 Documentation Home**
 
+** [[Home]] **
+
+** Index **
+
+**Authors**
+
+**Reviewer**
+
+**[[TPC Chairs]]**
+
+**Publication Chair**
+
+**Session Chair**
+
+<!-- 
 * [[Install]]
 * [[Start]]
 * [[FAQ|Frequently-asked-questions]]
@@ -34,4 +49,4 @@
 * [[Party]]
 * [[Chimaera Wing|Chimaera-Wing]]
 * [[Hardcore]]
-* [[Credits]]
+* [[Credits]] -->

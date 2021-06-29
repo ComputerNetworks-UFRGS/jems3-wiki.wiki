@@ -1,6 +1,6 @@
-Welcome to the jems3-frontend wiki!
+# Welcome to the jems3-frontend wiki!
 
-For documentation, please go to [JEMS3 Manual English](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/JEMS3-Manual-English) (in english).
+For acessing the application documentation, the provided sidebar in the right links to the different document sections (in english).
 
 
 ## Como editar a documentação
