@@ -16,6 +16,8 @@ Dessa forma, os arquivos podem ser editados diretamente no seu editor de texto, 
 O GitHub trabalha com arquivos [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 Um editor sugerido, que contém ferramenta de preview de Markdown, é o [VS Code](https://code.visualstudio.com/).
 
+Novas páginas precisam ser adicionadas manualmente em `_Sidebar.md` para serem mostradas na guia lateral.
+
 ## Como a Wiki afeta a documentação interna do JEMS3
 
 A aplicação, no seu pipeline de deployment (quando uma nova versão do sistema é lançada) irá clonar o repositório da Wiki e inseri-lo na sua pasta de assets, em `src/assets/wiki`.
