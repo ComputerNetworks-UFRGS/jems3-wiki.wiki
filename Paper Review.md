@@ -113,7 +113,7 @@ Reviews can be assigned to reviewers in _Reviews -> Assignment Suggestions_. You
 
 ![](images/jems_21.png)
 
-JEMS has its own assignment suggestion [algorithm](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/TPC-Chair-Additional-Information) that considers some conditions, including:
+JEMS has its own assignment suggestion [algorithm](https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki/TPC-Chair-Additional-Information) that considers some conditions, including:
 
 * the reviewer (TPC member) had bidden/claimed the paper
 * the paper is not yet assigned to the reviewer
@@ -138,4 +138,4 @@ Reviewers can also be notified for reviews that are pending, i.e., unfinished bu
 
 ![](images/jems_26.png)
 
-Next phase: **[Rebuttal and Discussion phase](https://github.com/ComputerNetworks-UFRGS/jems3-frontend/wiki/Rebuttal-and-Discussion-Phase)**
+Next phase: **[Rebuttal and Discussion phase](https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki/Rebuttal-and-Discussion-Phase)**

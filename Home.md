@@ -9,7 +9,7 @@ The user shown documentation does not include this page and it's default page is
 A melhor forma para editar essa Wiki é clonando o repositório Git:
 
 ```
-git clone https://github.com/ComputerNetworks-UFRGS/jems3-frontend.wiki.git
+git clone https://github.com/ComputerNetworks-UFRGS/jems3-wiki.wiki.git
 ```
 
 Dessa forma, os arquivos podem ser editados diretamente no seu editor de texto, fazendo referências para outras páginas e arquivos (como imagens) com caminhos relativos.
