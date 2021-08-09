@@ -1,6 +1,6 @@
 ### Registration Form
 _____
-The JEMS registration form for new users is available at this URL: [[https://jems3.sbc.org.br/signup]]
+The JEMS registration form for new users is available at this URL: [https://jems3.sbc.org.br/signup](https://jems3.sbc.org.br/signup)
 
 _____
 To register, you have to fill in at least the following fields in the form: _first name_, _last name_, and _email address_.
