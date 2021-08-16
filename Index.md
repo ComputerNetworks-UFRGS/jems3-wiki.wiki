@@ -8,7 +8,7 @@ The acronym **JEMS** stands for _"Journal and Event Management System"_. The mai
 
 **Frequent Asked Questions**: If you have questions about the system please check our [Frequent Asked Questions](Frequent-Asked-Questions) (FAQ) list before emailing the question to one of the [JEMS Administrators](JEMS-Administrators).
 
-**JEMS 3 - GitHub Wiki**: Alternatively you can access the JEMS 3 Manual on the GitHub at: [https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki](https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki).
+**JEMS 3 - GitHub Wiki**: Alternatively, you can access the JEMS 3 Manual on GitHub at: [https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki](https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki).
 ______________________
 
 **I Need Help**: If you are already a registered user and your event is available in JEMS choose one of the options bellow that represents your role on the event to access the help pages:
