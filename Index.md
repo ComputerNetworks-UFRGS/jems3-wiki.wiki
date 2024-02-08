@@ -1,14 +1,14 @@
 ### Welcome to JEMS!
 ____________
-**JEMS** (Journal and Event Management System) supports the processes of paper submission, review, and publication in scientific events and journals. For a general overview of JEMS functionalities, take a look at the [JEMS Overview](JEMS-Overview) page.
+**JEMS** (Journal and Event Management System) supports the processes of paper submission, review, and publication in scientific events and journals. For a general view of JEMS functionalities, you can check out the [JEMS Overview](JEMS-Overview) page.
 
-**User Registration**: Before starting using JEMS all users need to register through the online [Registration Form](Registration-Form), by providing basic registration information. After the registration, an activation link is automatically sent to the user by email. Before starting to use the system it is highly recommended for users to read the [General Recommendations for Users](General-Recommendations-for-Users).
+**User Registration**: To use JEMS, users must register through the online [Registration Form](Registration-Form), providing basic registration info. After that, an activation link is sent to the user by e-mail. Before using the system, we suggest users read the [General Recommendations for Users](General-Recommendations-for-Users).
 
-**Using JEMS For My Event**: If you are organizing and event and want to use JEMS for it learn how to do that on this page [How to use JEMS for my Event](How-to-use-JEMS-for-my-Event).
+**Using JEMS For my Event**: If you are organizing an event (e.g., symposium, conference, workshop) and want to use JEMS, please refer to [How to use JEMS for my Event](How-to-use-JEMS-for-my-Event).
 
-**Frequent Asked Questions**: If you have questions about the system please check our [Frequent Asked Questions](Frequent-Asked-Questions) (FAQ) list before emailing the question to one of the [JEMS Administrators](JEMS-Administrators).
+**Frequent Asked Questions**: If you have questions about JEMS, please check our [Frequent Asked Questions](Frequent-Asked-Questions) (FAQ) page. If you need extra questions, contact one of the [JEMS Administrators](JEMS-Administrators).
 
-**JEMS 3 - GitHub Wiki**: Alternatively, you can access the JEMS 3 Manual on GitHub at: [https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki](https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki).
+**JEMS 3 - GitHub Wiki**: You may also want to access the JEMS 3 Manual on GitHub at [https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki](https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki).
 ______________________
 
 **I Need Help**: If you are already a registered user and your event is available in JEMS choose one of the options bellow that represents your role on the event to access the help pages:
