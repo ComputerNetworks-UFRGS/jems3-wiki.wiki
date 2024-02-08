@@ -11,10 +11,10 @@ ____________
 **JEMS 3 - GitHub Wiki**: You may also want to access the JEMS 3 Manual on GitHub at [https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki](https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki).
 ______________________
 
-**I Need Help**: If you are already a registered user and your event is available in JEMS choose one of the options bellow that represents your role on the event to access the help pages:
+**I Need Help**: If you are a registered user and/or your event is already hosted in JEMS, choose one of the options below:
 
-- [Authors of papers](Authors): if you want information on how to submit your paper or upload your manuscript;
-- [Paper reviewer](Reviewer): if you want information on how to inform your topic of interests, how to see the papers assigned to you, or how to input your reviews;
-- [TPC Chairs](TPC-Chairs): if you want information on the management of your conference;
-- [Publication Chair](Publication-Chair): if you are responsible for printing and organizing the proceedings of an event and want to access accepted papers information and download the files;
-- [Session Chair](Session-Chair): if you are chairing a session in and event and want to access the manuscripts, author information, and reviews of the papers in your session.
+- [Authors of papers](Authors) - For information on how to submit your paper or upload your manuscript;
+- [Paper reviewer](Reviewer) - If you need information on how to inform your topics of interest, how to see the papers assigned to you, or how to review a paper;
+- [TPC Chairs](TPC-Chairs) - If you want information on how to manage your conference;
+- [Publication Chair](Publication-Chair) - For guidelines on how to organize the proceedings of your event and track the publication status of papers to be published;
+- [Session Chair](Session-Chair) - In case you are chairing a technical session and want to access the manuscripts, author information, and reviews of the papers in that session.
