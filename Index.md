@@ -1,6 +1,6 @@
-### Welcome To The JEMS Manual!
+### Welcome to JEMS!
 ____________
-The acronym **JEMS** stands for _"Journal and Event Management System"_. The main objective of JEMS is to support the management of the paper review and publication for scientific events. For a general overview of JEMS functionalities consult this page [JEMS Overview](JEMS-Overview).
+**JEMS** (Journal and Event Management System) supports the processes of paper submission, review, and publication in scientific events and journals. For a general overview of JEMS functionalities, take a look at the [JEMS Overview](JEMS-Overview) page.
 
 **User Registration**: Before starting using JEMS all users need to register through the online [Registration Form](Registration-Form), by providing basic registration information. After the registration, an activation link is automatically sent to the user by email. Before starting to use the system it is highly recommended for users to read the [General Recommendations for Users](General-Recommendations-for-Users).
 
