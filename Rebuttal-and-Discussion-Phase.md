@@ -24,3 +24,4 @@ You can enable the Rebuttal/Discussion option and set the period (start and end)
 It is also possible to enable authors to view the reviews in _Reviews > Configuration > Visualization > Authors can view reviews_
 
 Next phase: **[Paper Selection and Notification phase](https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki/Selection-Phase)**
+
