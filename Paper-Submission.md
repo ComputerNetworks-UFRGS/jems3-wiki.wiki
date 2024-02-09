@@ -54,3 +54,4 @@ Optionally, you can create a submission form to gather additional information of
 
 
 Next phase: **[Paper Review phase](https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki/Paper-Review)**
+
