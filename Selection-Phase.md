@@ -20,4 +20,4 @@ To notify articles of different tracks or categories, you can do the following w
 
 NOTE: When applicable, track files can be configured to receive new files, such as the camera-ready.
 
-Note that changing the submission status to accepted/rejected IS NOT shown to authors until they receive the notification. They will see the "Active" status until receiving the notification. After being notified, authors can access the comments and final status of the submission. 
+Note that changing the submission status to accepted/rejected IS NOT shown to authors until they receive the notification. They will see the "Active" status until receiving the notification. After being notified, authors can access the comments and final status of the submission.
