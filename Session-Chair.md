@@ -1,4 +1,4 @@
 ### Help For Session Chairs
-__________
+___________
 
 In progress.
