@@ -26,4 +26,9 @@
 
 **[[Session Chair]]**
 
-**[[JEMS About]]**
+**[[About]]**
+
+* [[JEMS About]]
+* [[SBC]]
+* [[UFRGS]]
+* [[Customer Reports]]
