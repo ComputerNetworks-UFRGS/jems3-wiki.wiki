@@ -2,8 +2,8 @@ In a **single-round** event (the default, and the way JEMS always worked), all r
 
 Round | Who reviews | What happens
 ----- | ----------- | ------------
-1. Peer review | TPC members | All submissions are reviewed.
-2. Meta-review | A smaller group (e.g., "Area chairs") | Only the submissions that the chair **advanced** are consolidated and receive a recommendation.
+1\. Peer review | TPC members | All submissions are reviewed.
+2\. Meta-review | A smaller group (e.g., "Area chairs") | Only the submissions that the chair **advanced** are consolidated and receive a recommendation.
 
 Each round has **its own**:
 
@@ -95,13 +95,13 @@ With two rounds, the timeline shows the status and the number of reviews of each
 
 Step | What it shows | Shortcut
 ---- | ------------- | --------
-1. Form | Whether the round uses its own form or still uses round 1's form. | _View form_
-2. Who reviews | The TPC groups that review (or the whole TPC). | _Choose groups_
-3. Deadlines and rules | The review deadline. | _Configure round_
-4. Assign reviewers | How many submissions already have the required reviews. | _Suggest and assign_
-5. Progress | Whether the round is open and how many reviews are done. | _Status per submission_
-6. Advance submissions | Choose which submissions go to the next round. In the last round, the final decision is made in "Notify authors". | _Choose submissions_
-7. Round result (optional) | Send the completed reviews of the round to the authors. | _Send result_ and _Notify authors_
+1\. Form | Whether the round uses its own form or still uses round 1's form. | _View form_
+2\. Who reviews | The TPC groups that review (or the whole TPC). | _Choose groups_
+3\. Deadlines and rules | The review deadline. | _Configure round_
+4\. Assign reviewers | How many submissions already have the required reviews. | _Suggest and assign_
+5\. Progress | Whether the round is open and how many reviews are done. | _Status per submission_
+6\. Advance submissions | Choose which submissions go to the next round. In the last round, the final decision is made in "Notify authors". | _Choose submissions_
+7\. Round result (optional) | Send the completed reviews of the round to the authors. | _Send result_ and _Notify authors_
 
 ![Step 4, Assign reviewers, shows how many submissions already have the required reviews](images/multi-round/37-rounds-step-assign.png#themed "Step 4: Assign reviewers")
 
