@@ -1,3 +1,5 @@
+> Does your event have more than one review stage (for example, peer review followed by a meta-review)? See **[Multi-Round Review](https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki/Multi-Round-Review)**. The steps below describe the standard single-round process, which is also round 1 of a multi-round event.
+
 The paper review phase has the following configuration steps:
 
 1. Configure the review:

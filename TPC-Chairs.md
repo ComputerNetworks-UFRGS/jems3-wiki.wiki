@@ -8,6 +8,8 @@ Most of the scientific events go through the following phases: (i) _event creati
 
 **[Paper Review phase](https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki/Paper-Review)**
 
+**[Multi-Round Review](https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki/Multi-Round-Review)** (events with more than one review stage, such as peer review followed by meta-review)
+
 **[Rebuttal and Discussion phase](https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki/Rebuttal-and-Discussion-Phase)**
 
 **[Paper Selection and Notification phase](https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki/Selection-Phase)**
