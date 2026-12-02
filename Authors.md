@@ -1,33 +1,79 @@
-### Help For Authors Of Papers
-_________
-This page guides authors of papers of events registered on JEMS. 
+This page guides the authors of papers in events hosted in JEMS: how to submit, how to upload files, how to follow the submission and what to do when the reviews arrive.
 
-After registering on the system, any user is allowed to register papers on conferences accepting paper registration. The list of conferences accepting registration is displayed on the _Events_ page or on the main page of JEMS after login. In order to submit papers user have to follow the following steps.
+## Before you start
 
-1. Click on the name of the event for which you want to submit a paper in the Events page. This will redirect you to the event homepage in JEMS.
-2. On the specific page of the event, select the appropriate submission track, click on the button with the label "Submit".
-3. Fill in the paper information in the registration form:
-- **Initial info**: Inform the title and abstract of the submission;
-- **Author**: the author surname or email as registered in JEMS. All paper authors must be registered in JEMS before the paper submission;
-- **Topics**: select the appropriate topics for the paper;
-- **Submission files**: click in the upload  icon to upload the file containing your paper. The acceptable formats for the file are defined by the conference chair, e.g. PDF, PS, or DOC. You can also upload later the manuscript, see bellow.
-4. Click on the **Submit** button and you will see the confirmation of your paper registration;
+* You need a JEMS account. See the [Registration Form](Registration-Form).
+* **All the authors of the paper must be registered in JEMS** before the submission, because they are added by name or e-mail.
+* Events that accept submissions are listed on the page _Events_, which is also the first page after the sign-in.
 
-![image](images/authors0.png)
+## Submitting a paper
 
-________________________________
-### Frequent Asked Questions For Authors
+1. In _Events_, click the name of the event. This opens the event home page.
+2. In the table of tracks (columns **Track**, **Registration deadline**, **Files** and **Actions**), find the track you want and click **Submit**. If the track is closed or has not opened yet, the button is disabled.
+3. Go through the steps of the **Create new submission** form. The steps that appear are defined by the event chair, and the usual ones are:
 
-- **How To Upload The Paper Manuscript**: access "_My submissions_" menu or the home page of the conference in JEMS and you will see the list of your submissions. Click on the title of the submission you want to upload and look for the upload image in the file table.
+Step | What to fill in
+---- | ---------------
+Initial info | The **Title** and the **Abstract**.
+Authors | Search the authors by name, e-mail or id. You can reorder them by dragging and dropping.
+Topics | Select the topics of the paper. The chair may define a minimum and a maximum number of topics.
+Submission files | Upload the manuscript and other files required by the track (see the next section). You can also do it later.
+Extra items | Additional questions defined by the event, when there are any.
 
-- **How To Include Extra Files In My Submission**: The chair of the event may define extra files that should also be uploaded during submission, for example, video and presentation files. This should be done following the same procedure described above for the Manuscript upload.
+4. In the last step, click **Create**. A dialog tells you that the submission was created.
 
-- **How To See The Status Of My Submission**: You can check at any time the status of your submission in JEMS (access **My Submissions**) to see if it is under review or it has been accepted/rejected.
+A submission stays with the status _Draft_ until you upload the files that the track requires. Drafts are counted in the badge of the _My submissions_ menu.
 
-- **Where Can I See The Reviews Of My Submission**: When made available by the Chair the reviews of the submission can be visualized just bellow the table that displays your submission information.
+## Uploading and replacing files
 
-- **How Can I Write A Rebuttal**: rebuttal is a text written by the paper authors stating their counter argument for the reviewers of the submissions. This option is not always used by the chairs of the event. In case the chair decides to use this, the option to write the rebuttal is available in the end of the page that shows your submission information in JEMS bellow the Reviews of your submission.
+The submission page has a **Files** table. Drag and drop a file onto the table, or use the upload icon of the row.
 
-- **How Do I Upload A Camera-Ready/Final Version Of My Submission**: usually camera-ready manuscripts are uploaded in the system as extra-files, and should be uploaded in the page that shows the paper information. Look in this page for the upload icon.
+* The track defines the **file types** accepted (for example PDF), the **maximum size**, the **maximum number of pages** and the **upload deadline** of each file. These rules appear next to the table.
+* The chair may ask for **extra files**, such as a video or a presentation. They are uploaded the same way as the manuscript.
+* The **camera-ready** (final) version is usually another file of the same table. Look for the upload icon of that row.
+* Use **Delete** in the row to remove a file, when it is allowed.
 
+## Following your submissions
 
+* Open _My submissions_ to see all your submissions. The status filters are _Submitted_, _Accepted_, _Rejected_, _Draft_ and _Withdrawn_. The toggle **Include old submissions** shows submissions of events that are already over.
+* Click a title to open the submission page. The status appears in the header of the page.
+* After the registration deadline you can only edit the submission if the event allows it. Otherwise the page shows: _The submission cannot be edited because the track is closed._
+* To change title, abstract, authors, topics or answers, click **Edit** on the submission page.
+
+## Seeing the reviews
+
+The **Reviews** section of the submission page shows the reviews **only after the chair releases them**. Before that, the page shows _The reviews have not been released to authors yet._
+
+* The reviewers are anonymous: _Reviewer #1_, _Reviewer #2_, and so on.
+* The chair decides whether the scores are shown together with the comments.
+* In an event with [several review rounds](Multi-Round-Review), each round has its own block, with the name of the round, how many reviews are complete and, if the scores were released, the averages. The reviews of a round only appear when the chair releases that round, and you may receive a round result before the final decision.
+* The final decision (accepted or rejected) arrives by e-mail and is shown in the status of the submission.
+
+## Rebuttal
+
+The rebuttal is a text written by the authors with their counter-arguments to the reviewers. Not every event uses it.
+
+* When the chair enables it, the **Rebuttal** section appears below the reviews, with the dates of the period.
+* Write your text in **Write your rebuttal:** and click **Send**, while the period is open.
+* After the period closes, the text stays visible, but cannot be changed.
+* The discussion among reviewers (_Discussion messages_) is not visible to the authors.
+
+## Withdrawing a submission
+
+On the submission page, open the **Actions** menu and choose **Withdraw submission**. You can give a reason, which is optional. Withdrawing takes the paper out of the review process, but its records stay in the system.
+
+The option is only available if the event chair allowed authors to withdraw in the current status of the submission. When it is not allowed, the system says that withdrawing is unavailable at the moment, and you should contact the chairs.
+
+## Other actions on the submission page
+
+The **Actions** menu also lets you send an e-mail to all the authors, see the submission history and download the submission page as HTML or PDF. If the event offers certificates, you can issue the presentation certificate there.
+
+## Frequent questions
+
+**Where do I upload the manuscript later?** In _My submissions_, click the title and use the upload icon in the **Files** table.
+
+**I cannot see the submit button.** The track may be closed or not yet open. Check the dates in the table of tracks.
+
+**Where do I see the status of my paper?** In _My submissions_ and in the header of the submission page.
+
+More answers are in the [Frequent Asked Questions](Frequent-Asked-Questions).

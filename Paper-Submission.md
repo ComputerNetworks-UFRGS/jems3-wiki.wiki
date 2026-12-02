@@ -1,57 +1,103 @@
-After accessing your event at the Events I'm Chairing menu, you can edit the basic required configuration to open the paper submission. To do so, click on "Administrate Event" and follow the required steps below:
+Before authors can submit, the chairs must do the basic configuration of the event: topics, tracks (with dates and files), the e-mail templates and, optionally, a submission form. All of it is done in the chair area of the event (open the event from **Events I'm chairing**). The **Checklist** page (_Event > Checklist_) lists these tasks in the **Submission phase**.
 
-1. Define the topics of the conference in _Settings > Event Topics_:
+## Step by step
 
-You can define categories, and in each category different topics. Categories can be seen as _parent_ topics and can be created by adding a new topic and leaving the _Category_ field blank. Topics are created similarly, but a category should be select in the _Category_ field. Click on "Save" to save the topics.
+1. [Define the topics](#1-define-the-topics): _Event > Topics_.
+2. [Create the tracks](#2-create-the-tracks-and-their-files): _Submissions > Tracks_.
+3. [Adjust the e-mail templates](#3-adjust-the-e-mail-templates): _Emails > Email templates_.
+4. [Create the submission form](#4-create-the-submission-form-optional) (optional): _Submissions > Submission form_.
+5. Follow the [publication controls](#author-registration-copyright-and-presentation) if the event needs them: _Publication > Publication controls_.
 
-![](images/jems_4.png)
+## 1. Define the topics
 
-NOTE: only topics can be selected for submission (categories cannot be selected).
+Open _Event > Topics_ (page "Event topics").
 
-You can also inherit topics from other events by selecting the event in the drop-down menu and then choosing the desired topics as shown in the figure.
+* **New topic** creates a main topic and **New sub-topic** creates a topic under it. You can add several topics at once, separated by `;`. Use **Reorder** to change the order.
+* **Copy topics from another event** (or **Import from another event** when the list is empty) inherits the topics of a previous event: choose the event, mark the topics (**Mark all** helps) and click **Add topics to event**.
+* **Require between ... and ...** sets the minimum and the maximum number of topics each submission must have (0 as maximum means no limit).
+* Click **Save topics** to save.
 
-![](images/jems_6.png)
+TPC members (reviewers) can select their topics of interest. The topics of interest define which papers a reviewer can bid for and feed the [assignment suggestion algorithm](TPC-Chair-Additional-Information).
 
-NOTE: TPC members (reviewers) can select their topics of interest. The topics of interest will ultimately determine the papers the reviewer can bid to review and on the JEMS assignment suggestion algorithm.
+## 2. Create the tracks and their files
 
-2. Configure the tracks and dates in _Settings > Event Tracks_:
+A **track** groups the papers of an event according to some criterion. An event can have several tracks: for example, a main track, a poster track, a demo track or a workshop track. Open _Submissions > Tracks_ and click **Add** (or the pencil icon to edit a track). Each track has these parts.
 
-A track define a set of papers grouped according to a criteria. An event can have multiple tracks. For example, an event can have a main track, a poster track, a demo track, a workshop track and so on. To add a new track, click on "Add".
+**Registration**
 
-![](images/jems_7.png)
+Field | What it does
+----- | ------------
+Track title | The name of the track.
+Make public at | When the track becomes visible to authors (shown as "Visible starting at" in the list of tracks).
+Registration deadline | The limit to register submissions. After it, authors can still edit the information of a submission (not its files) only if its status is one of those marked in **Submission edit**.
 
-In the next screen you can define the name of the track and the "Open At" and "Close At" dates. These dates define the period that the track allows registry and editing (information, not files) of submissions. After filling the information click on "Save Track".
+**Submission edit and withdrawal.** In _Submission edit_ you choose in which statuses (_Draft_, _Submitted_, _Accepted_, _Rejected_) authors can still edit the submission information after the registration deadline. In _Submission withdrawal_ you choose in which statuses authors can withdraw a submission, and whether they can withdraw it while it is being reviewed (status Draft or Submitted).
 
-![](images/jems_8.png)
+**Submission files.** Each track has one or more **track files**: the files the authors must upload (for example, the paper for review and, later, the camera-ready version). Click **Add track file** and set:
 
-Next, you can define the _Track Files_ that will enable authors to submit files for the corresponding track. You can configure the information of each Track File, defining name, file format (PDF, DOC, HTML, among others), the maximum number of pages, maximum file size, opening and closing period - "Open At" indicates when the track file will be visible to authors while "Close At" defines the submission deadline for that track file.
+Field | What it does
+----- | ------------
+File Name, Description | What the author sees when uploading.
+File formats | Allowed formats (PDF, DOC, HTML, among others).
+Template URL | A link to the template authors should follow.
+Maximum pages number | 0 means no limit. For page-counted formats you can also allow the file to exceed the limit.
+Maximum file size | In MB; 0 means no limit.
+Make public at | When the file becomes visible to authors.
+Upload deadline | The deadline to upload this file.
+Required upload | Whether the author must upload it.
+Visible to | Reviewer and/or Session chair.
+Use experimental SBC template | Marks the file as required to follow the SBC template.
 
-![](images/jems_9.png)
+You can add as many track files as you want (for example, one for the regular submission and another for the camera-ready version) or delete them with **Delete track file**. Click **Save** to save the track and its files. JEMS also checks the deadline, size and file type on the server when the author uploads.
 
-You can add many track files as you want (e.g. one for the regular submission and one for the Camera-Ready version) or delete track files. After done, click on "Save Track Files".
+If the event is connected to the Dataverse, the track also has a **Dataverse subcollection** and each track file an **Integrate** option; see [Additional Information](TPC-Chair-Additional-Information).
 
-Finally, chairs can create checklists for each track, defining for whom it will be visible and modifiable.
+![Event tracks list](images/jems_7.png "Tracks (older layout)")
+![Track settings with dates](images/jems_8.png "Track dates (older layout)")
+![Track files](images/jems_9.png "Track files (older layout)")
 
-![](images/jems_10.png)
+## 3. Adjust the e-mail templates
 
-3. Adjust the email templates in _Settings > Email Templates_:
+Open _Emails > Email templates_. The page lists all the templates of the event (for example, _On submission create_, _On submission change_, _On submission withdraw_, _On missing manuscript_ and _On upload problem_ in this phase). Click a template to open its editor.
 
-There are many e-mail templates that can be configured in the drop-down menu. Some of them are shown in the figure.
+* The template comes with a default text. Edit the **Subject** and the **Message**; type `{{` to open the list of available fields, and use the preview to see the final e-mail.
+* In **Email copy to** you can add users to the copy list. The chairs of the event are added automatically.
+* **Import templates** copies templates from another event.
 
-![](images/jems_11.png)
+The Checklist suggests reviewing at least _Email for submission uploaded_, _Email for submission withdrawn_ and _Email for submission change_.
 
-The email template used to inform authors that a submission was created is show in the figure.
+![E-mail templates](images/jems_11.png "Email templates (older layout)")
+![Template of the submission created e-mail](images/jems_12.png "Template editor (older layout)")
 
-![](images/jems_12.png)
+## 4. Create the submission form (optional)
 
-Users can be included/removed from the CC list in each e-mail template. Users in the Chair list are included as CC automatically.
+Open _Submissions > Submission form_ to collect additional information about each submission. The form can be imported from another event or created from scratch. Questions can be of three types: **checkbox**, **radio** or **text**, and each one can be **required** and/or **hidden to the author**. Click **Save form** when you finish.
 
-4. Configure the submission form in _Settings > Submission Form_:
+If someone has already answered the form, editing or deleting a question erases the answers to it; JEMS warns you first.
 
-Optionally, you can create a submission form to gather additional information of the submission. The submission form can imported from other events or created from scratch. Questions can have three types: checkbox, radio and text. There are also options to make questions mandatory and/or to hide them from authors.
+The authors fill in this form in the **Extra items** step of the submission.
 
-![](images/jems_13.png)
+![Submission form](images/jems_13.png "Submission form (older layout)")
 
+## How authors submit
 
-Next phase: **[Paper Review phase](https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki/Paper-Review)**
+When the track is open, an author opens the event page and submits to the track. The submission steps are **Authors**, **Initial info**, **Topics** and, when the event has a submission form, **Extra items**; the submission is created in the **Draft** status and becomes **Submitted** automatically when all the required track files are uploaded. If the track is closed (or not open yet), the page says so and shows the date. See the [Authors](Authors) guide for the author's view.
 
+## Withdrawing submissions
+
+* **Authors** withdraw their own submission (button **Withdraw submission**, with an optional reason) as long as the track rules allow it. A withdrawn submission leaves the review process, but its data is not deleted. The template _On submission withdraw_ is used to notify.
+* **Chairs** can select submissions in the Submissions list and use **Withdraw submissions**. Withdrawn submissions do not receive reviewers and cannot advance in a multi-round event.
+
+## Author registration, copyright and presentation
+
+Open _Publication > Publication controls_ to track, for each submission, items needed to publish. The page has the sections **General**, **Author registration**, **Copyright transfer** and **Presentation (no-show)**, plus **Additional custom publication control** (your own controls, with who can view and who can edit each one):
+
+Control | What it tracks
+------- | --------------
+Author registration | Whether the submission is covered by an author registration in the event. You paste the list of covered submission IDs, one per row.
+Copyright transfer | Whether the authors transferred the copyright. Choose the **Electronic copyright transfer form**: **None**, **IEEE Copyright Form (eCF)** (authors must sign the electronic IEEE form) or **SBC**. You can also paste the list of IDs whose copyright was already transferred.
+Presentation (no-show) | Whether each submission was presented by its authors or was a no-show. It is set on the submission page (_Not set_, _Presented_ or _No-show_); session chairs also see the submissions that are still pending a presentation status.
+
+The results appear in _Publication > Publication status_ and as columns of the Submissions list (**Registration**, **Copyright transfer**, **No-show**, **IEEE Copyright**).
+
+Next phase: **[Paper Review](Paper-Review)**

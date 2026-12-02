@@ -1,27 +1,38 @@
-"Rebuttal" is a text that the authors write to argue against the reviewers. Discussion period is an option the system has for reviewers to exchange messages. These options are optional and the idea is that after the reviewers finish the reviews the authors can look at the reviews and write a text (rebuttal) trying to defend their article against the reviews. After the author writes the rebuttal the reviewers can look, discuss by system exchanging messages that may be anonymous, and then try to have consensus (that is the discussion period). This is the procedure followed by some chairs but it is also possible, for example, to use the discussion period for reviewers to discuss reviews between them without a "rebuttal".
+After the reviewers finish their reviews, the event can have two optional activities before the decision: the **rebuttal** and the **discussion**. They are independent: you can use both, only one, or none.
 
-The authors of the discussion messages are the reviewers, but the messages are not identified. It is possible to show the identity of the other reviewers, but not of who was exactly the author of the messages. The person can always sign the message, but if she does not want it, it can be anonymous. Of course, in the case of an article that has only 2 reviewers, they will know who wrote it, but for 3 or more reviewers they will never know which of the others wrote the message, even if they know the identity of others.
+Activity | Who takes part | What it is
+-------- | -------------- | ----------
+Rebuttal | Authors | A text in which the authors react to the reviews, defending their paper. It needs the authors to be allowed to see the reviews.
+Discussion | Reviewers (and chairs, who follow it) | Messages exchanged by the reviewers of a paper, to reach a consensus. Authors never see them.
 
-In summary what happens is:
+A typical flow is: the reviewers finish their reviews, the authors read them and write a rebuttal, then the reviewers read the rebuttal, discuss through messages and, if they agree on a new opinion, update their reviews. The discussion can also be used alone, so that reviewers talk among themselves without a rebuttal.
 
-1. The chairs open the reviews between the reviewers (anonymous or not);
-2. Chairs open the discussion;
-3. Reviewers discuss whether they find it necessary (through messages) and the chairs can follow the messages;
-4. Reviewers may change their reviews during this time if they reach a consensus through discussions.
+## Enabling the rebuttal and the discussion
 
-At the time the discussion period is open the reviewers are not notified automatically, the event chair must advise the reviewers that it is possible to discuss the reviews. This can be done in two different ways:
+Open _Reviews > Configuration_ (page "Review configuration"). The **Checklist** has the same tasks in its **Discussion phase**: _Define rebuttal dates_, _Define discussion period dates_, _Allow TPC to view reviews_ and _Notify reviewers_.
 
-1. By sending an email through the _Events I'm Chairing > Administrate Event > People > Send email_ interface to all reviewers of all articles indicating that it is possible to discuss peer reviews if they find it necessary;
-2. By sending an initial discussion message on articles that have conflicting reviews. Articles with conflicting reviews can be identified through the Span information available as a filter at _Events I'm Chairing > Administrate Event > Submissions_.
-To enable the Rebuttal and the Discussion, just go to:
+1. In **Rebuttal**, turn on **Enable and show rebuttal** and set when the rebuttal period starts and ends.
+2. In **Discussion messages**, turn on **Enable discussion messages** and set when the discussion period starts and ends.
+3. In **Reviews visible to authors**, turn on **Authors can view reviews** (and, if you want, **Authors can view review scores**). Without it the authors have nothing to reply to.
+4. In **Reviews visible to reviewers**, choose **All**, so that each reviewer can read the reviews of the others before discussing.
+5. Click **Save changes**.
 
-* _Events I'm Chairing > Administrate Event > Reviews > Configuration_;
+![Rebuttal and discussion periods in the review configuration](images/jems_27.png "Rebuttal and Discussion Messages sections (older layout)")
 
-You can enable the Rebuttal/Discussion option and set the period (start and end) for the rebuttal/discussion.
+In a multi-round event, rebuttal and discussion are set per round; the messages and rebuttals of previous rounds are shown as read-only. See [Multi-Round Review](Multi-Round-Review).
 
-![](images/jems_27.png)
+## What each person sees
 
-It is also possible to enable authors to view the reviews in _Reviews > Configuration > Visualization > Authors can view reviews_
+* **Authors** write the rebuttal on the page of their submission, while the rebuttal period is open. When they send it, the first author receives an e-mail (template _On rebuttal send_). They never see the discussion messages.
+* **Reviewers** and **chairs** see the rebuttal and exchange discussion messages on the submission page, while the discussion period is open. Each new message is sent by e-mail to the reviewers of the paper and to the chairs (template _On discussion message send_). Chairs can delete a message.
+* **Who wrote each message.** The messages are written by reviewers. By default, a TPC member sees the messages of the other reviewers without a name: they appear as _Reviewer #1_, _#2_ and so on. If you set **Show reviewers' identity to > All** in the review configuration, TPC members see who wrote each message. The chairs always see the senders (except when the reviewer's identity is hidden from the chairs because of a chair-authored paper, see [Paper Review](Paper-Review)). Each person always sees their own messages as theirs. With only 2 reviewers, each one obviously knows who wrote the other message.
+* **Reviewers can change their reviews** during this time if the discussion leads to a consensus (unless the review is blocked after the deadline).
 
-Next phase: **[Paper Selection and Notification phase](https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki/Selection-Phase)**
+## Opening the discussion
 
+When the discussion period starts, reviewers are **not notified automatically**: the chair must tell them that they can discuss the reviews. There are two ways:
+
+1. Send an e-mail to all reviewers in _Emails > Send email_. Choose **Reviewers** as recipients (you can restrict them to a track, a submission group or a TPC group), and say that they can discuss the reviews if they find it necessary.
+2. Send an initial discussion message in the papers whose reviews conflict. To find them, use the span: in _Submissions > Submissions list_, show the column **Span of scores** (menu of columns, group _Reviews and scores_), sort by it, and compare it with the limits of _Review conflict detection_ in the review configuration.
+
+Next phase: **[Selection Phase](Selection-Phase)**

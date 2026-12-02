@@ -1,20 +1,30 @@
-### Welcome to JEMS!
-____________
-**JEMS** (Journal and Event Management System) supports the processes of paper submission, review, and publication in scientific events and journals. For a general view of JEMS functionalities, you can check out the [JEMS Overview](JEMS-Overview) page.
+**JEMS** (Journal and Event Management System) supports paper submission, review and publication in scientific events and journals. This manual explains how to use it, whether you are an author, a reviewer, a chair or an event organizer.
 
-**User Registration**: To use JEMS, users must register through the online [Registration Form](Registration-Form), providing basic registration info. After that, an activation link is sent to the user by e-mail. Before using the system, we suggest users read the [General Recommendations for Users](General-Recommendations-for-Users).
+## Getting started
 
-**Using JEMS For my Event**: If you are organizing an event (e.g., symposium, conference, workshop) and want to use JEMS, please refer to [How to use JEMS for my Event](How-to-use-JEMS-for-my-Event).
+Page | What you will find
+---- | ------------------
+[JEMS Overview](JEMS-Overview) | A general view of how an event runs in JEMS, from the request to the final decision.
+[Registration Form](Registration-Form) | How to create your account and activate it.
+[General Recommendations for Users](General-Recommendations-for-Users) | Good practices before you start using the system.
+[How to use JEMS for my Event](How-to-use-JEMS-for-my-Event) | What to do (and what it costs) if you are organizing an event.
+[Frequent Asked Questions](Frequent-Asked-Questions) | Quick answers to common problems, such as password recovery and missing menus.
+[JEMS Administrators](JEMS-Administrators) | How to reach the people who support JEMS.
 
-**Frequent Asked Questions**: If you have questions about JEMS, please check our [Frequent Asked Questions](Frequent-Asked-Questions) (FAQ) page. If you need extra questions, contact one of the [JEMS Administrators](JEMS-Administrators).
+## I need help
 
-**JEMS 3 - GitHub Wiki**: You may also want to access the JEMS 3 Manual on GitHub at [https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki](https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki).
-______________________
+If you already have an account, or your event is hosted in JEMS, choose the page for your role:
 
-**I Need Help**: If you are a registered user and/or your event is already hosted in JEMS, choose one of the options below:
+Role | Read this page when you want to...
+---- | ----------------------------------
+[Authors](Authors) | submit a paper, upload files, follow the status, read the reviews or write a rebuttal.
+[Reviewers](Reviewer) | choose your topics of interest, bid on submissions, accept an invitation and write a review.
+[TPC Chairs](TPC-Chairs) | configure and manage your event: tracks, reviewers, review rounds, decisions.
+[Publication Chair](Publication-Chair) | track the publication status of accepted papers and organize the proceedings.
+[Session Chair](Session-Chair) | follow the submissions of the technical sessions you chair.
 
-- [Authors of papers](Authors) - For information on how to submit your paper or upload your manuscript;
-- [Paper reviewer](Reviewer) - If you need information on how to inform your topics of interest, how to see the papers assigned to you, or how to review a paper;
-- [TPC Chairs](TPC-Chairs) - If you want information on how to manage your conference;
-- [Publication Chair](Publication-Chair) - For guidelines on how to organize the proceedings of your event and track the publication status of papers to be published;
-- [Session Chair](Session-Chair) - In case you are chairing a technical session and want to access the manuscripts, author information, and reviews of the papers in that session.
+Events that use several review stages are described in [Multi-Round Review](Multi-Round-Review).
+
+## The JEMS 3 manual on GitHub
+
+You can also read this manual on GitHub: [https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki](https://github.com/ComputerNetworks-UFRGS/jems3-wiki/wiki).
