@@ -10,7 +10,7 @@ Open _Submissions > Submissions list_. It lists all the submissions of the event
 * The legend at the bottom shows how many submissions there are in each status, and the switch **Color rows based on submission status** paints the rows by status.
 * The **Actions** menu (three dots) exports the list: **Download as HTML page** and **Download as Excel spreadsheet**. **Compress and download files** downloads the submitted files. In multiple-round events the list also has the **Round** column; see [Multi-Round Review](Multi-Round-Review).
 
-![Submissions list](images/jems_28.png "Submissions list (older layout)")
+![Submissions list](images/manual/submissions-list.png#themed "Submissions list")
 
 ## 2. Set the status of the submissions
 

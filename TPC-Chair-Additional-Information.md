@@ -102,7 +102,7 @@ The **Publication** group has _Publication controls_ (author registration, copyr
 
 ### Certificates
 
-_Submissions > Certificate template_ is an editor of the presentation certificate: add text boxes (type `{{` to insert variables such as the title and authors), images and a background, preview it with sample data, download a test PDF, and import or export the template (.zip or .json). Once the event has a template, the **Issue certificate** button of the submission page is enabled (only for submission statuses that allow it).
+_Submissions > Certificate template_ is an editor of the presentation certificate: add text boxes (type `{{` to insert variables such as the title and authors), pictures and a background, preview it with sample data, download a test PDF, and import or export the template (.zip or .json). Once the event has a template, the **Issue certificate** button of the submission page is enabled (only for submission statuses that allow it).
 
 ### Deleted submissions
 
@@ -130,3 +130,5 @@ The superuser can enable, per event, three bulk uploads in _Event > Information 
 ### Accessibility
 
 Every user can open the **Accessibility** panel (a button available on every page) to adjust the interface: profiles (Low vision, Dyslexia, ADHD and concentration, Motion sensitive), text size, font, spacing, high contrast, color filters, highlighted links, stronger focus, large cursor, paused animations, a reading guide or mask, a focus mode for submission and review pages and the VLibras translator. The panel also lists the keyboard shortcuts and links to "About accessibility in JEMS".
+
+![Accessibility panel](images/manual/accessibility-panel.png#themed "Accessibility panel")

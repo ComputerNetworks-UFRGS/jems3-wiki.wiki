@@ -35,15 +35,14 @@ Discussion messages | **Enable discussion messages**, with start and end dates.
 Review allocation limits | The **number of reviews required for each paper**, and whether TPC members can assign submissions to **external reviewers** (people who are not in the TPC).
 Review conflict detection | JEMS calculates the **span** of a paper: the difference between the highest and the lowest score it received. A large span means disagreement. Define **span limit A** and **span limit B**: a span below A means agreement, between A and B means conflict, and above B means serious conflict.
 
-![Review configuration](images/jems_14.png "Review configuration (older layout)")
-![Review configuration, continued](images/jems_15.png "Review configuration, continued (older layout)")
+![Review configuration page](images/manual/review-settings.png#themed "Review configuration")
 
 ## 2. Build the review form
 
 Open _Reviews > Review form_ and click **Edit** (the page shows a preview of the form). You can add, change or remove questions, or import the questions of another event. Questions have one of three types: **checkbox**, **radio** (single choice) or **text**. Each question has a **short label**, used as a column title in the tables.
 
-![Review form](images/jems_16.png "Review form (older layout)")
-![Editing a question of the review form](images/jems_17.png "Editing the review form (older layout)")
+![Preview of the review form](images/manual/review-form.png#themed "Review form")
+![Editing a question of the review form](images/manual/review-form-editor.png#themed "Editing a question of the review form")
 
 For checkbox and radio questions you must define two parameters: the **Weight** and the **Global weight**. The sum of all the weights must be either 1 or 0, and so must the sum of all the global weights (otherwise JEMS refuses to save). These weights are used to calculate the average and the global (weighted) average of a paper, which can be used to rank the papers. In the Submissions list they appear as **Avg.** and **WAvg.**; here the second one is called GAvg. They are calculated as follows:
 
@@ -101,11 +100,13 @@ Click **Save form** to save the changes. If reviews were already filled in, dele
 
 Open _Emails > Email templates_ and review the templates of the review phase. The Checklist lists them: review invitation (_On review assigned to reviewer_), confirmed and declined invitations, review created, completed and changed, reminder (_On review remind_), late review (_On review late_), the delegation e-mails, the TPC invitation (_On tpc member invitation_) and its acceptance, and the e-mail asking the TPC to bid. See [Paper Submission](Paper-Submission) for how the template editor works.
 
-![E-mail templates of the review phase](images/jems_18.png "Email templates (older layout)")
+![Editor of the review invitation e-mail template](images/manual/email-template-review-invitation.png#themed "Editing the review invitation template")
 
 ## 4. Form the TPC
 
 Open _Reviews > People_ (the same page as _Event > People_). It has these tabs: **TPC members**, **TPC invitees**, **Declined invitations**, **TPC chairs** and **Publication chairs**.
+
+![Tabs of the People page](images/manual/people-tabs.png#themed "Tabs of the People page")
 
 There are two ways to bring someone to the TPC:
 
@@ -119,8 +120,8 @@ Other useful actions:
 * **Download** exports the e-mail list or an Excel spreadsheet.
 * Members with a not yet activated account are marked, with a button to resend the activation e-mail.
 
-![TPC members](images/jems_19.png "TPC members (older layout)")
-![TPC invitation list](images/jems_20.png "TPC invitation list (older layout)")
+![TPC members tab](images/manual/people-tpc-members.png#themed "TPC members")
+![TPC invitees tab](images/manual/people-tpc-invitees.png#themed "TPC invitation list")
 
 ## 5. Bids
 
@@ -139,9 +140,10 @@ Only submissions with status **Submitted** (and not withdrawn) receive suggestio
 
 A reviewer can also be assigned **one by one**, from the **Reviews** section of the submission page. This is the only way to assign reviewers who are **not** TPC members (when external reviewers are allowed).
 
-![Assignment suggestions, classic page](images/jems_21.png "Assignment suggestions, classic page (older layout)")
-![Suggested assignments](images/jems_22.png "Suggested assignments (older layout)")
-![Adjusting the suggested reviewers](images/jems_23.png "Adjusting the suggestions (older layout)")
+![Guided assignment, step 1: Scope](images/manual/assign-guided-scope.png#themed "Assignment suggestions, step 1: Scope")
+![Guided assignment, step 2: Reviewers](images/manual/assign-guided-reviewers.png#themed "Assignment suggestions, step 2: Reviewers")
+![Guided assignment, step 3: Strategy](images/manual/assign-guided-strategy.png#themed "Assignment suggestions, step 3: Strategy")
+![Guided assignment, step 4: Review and assign](images/manual/assign-guided-review.png#themed "Assignment suggestions, step 4: Review & assign")
 
 ## 7. Notify the reviewers
 
@@ -155,13 +157,13 @@ Notify late reviews | Reviewers with unfinished reviews after the deadline. | _O
 
 Select the reviewers and click **Notify reviewers**. A preview ("Example notification") shows the e-mail, with a link to edit the templates. Reviewers who received a delegated review of a paper written (or co-written) by a TPC chair are shown as "Anonymous reviewer". In a multi-round event the page has a round selector.
 
-![Notify reviewers](images/jems_24.png "Notify reviewers (older layout)")
+![Notify reviewers page](images/manual/notify-reviewers.png#themed "Notify reviewers")
 
 ## 8. Follow the progress
 
 * **Status per submission** shows, for each paper, how many reviews it has, in which state, and who is doing them.
 * **Status per reviewer** shows the workload and progress of each reviewer. Use it to find who is late.
 
-![Review status](images/jems_25.png "Review status (older layout)")
+![Status per submission report](images/manual/review-status-per-submission.png#themed "Status per submission")
 
 When the reviews are done, go on to the [Rebuttal and Discussion Phase](Rebuttal-and-Discussion-Phase) (if your event has one) or to the [Selection Phase](Selection-Phase).

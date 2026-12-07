@@ -42,3 +42,5 @@ The **Checklist** page (_Event > Checklist_) replaces the old "Event Wizard". It
 * **Options > Clear selections** unmarks all tasks.
 
 The checklist is only a to-do list for the chairs: ticking a task does not change anything else in the event.
+
+![Checklist of the event](images/manual/event-checklist.png#themed "Checklist")

@@ -15,7 +15,7 @@ Review process | **Single round** (the usual process) or **Multiple rounds** (fo
 Dataverse | Optional. Ask to use the SBC Dataverse to deposit the artifacts of the accepted papers. It is only a request: the administration decides when approving the event.
 TPC chairs | The people who will chair the event. Search users by name, e-mail or ID; you can reorder the chairs by drag and drop.
 
-![Request event creation form](images/jems_2.png "Request event creation (older layout)")
+![Request event creation form](images/manual/event-request-form.png#themed "Request event creation")
 
 Your request is listed under **Pending Requests** in **Events I'm chairing** until it is answered. You receive an e-mail when the request is accepted or rejected.
 
@@ -33,7 +33,7 @@ The administrator can also create an event directly, without a request. Only the
 
 The event appears in **Events I'm chairing**. Open it and start with the **Checklist**; the next step is the [Paper Submission phase](Paper-Submission).
 
-![Events I'm chairing, with the event card](images/jems_3.png "Events I'm chairing (older layout)")
+![Events I'm chairing, with the event card and a pending request](images/manual/events-chairing-list.png#themed "Events I'm chairing")
 
 ## Event information
 
@@ -51,8 +51,12 @@ Extra features | **Visible only to the superuser.** Turns on the bulk uploads (u
 
 The **Event card previews** at the bottom of the page show how the event looks on the JEMS3 landing page and at the top of the event page. The tracks shown in the card are managed in _Submissions > Tracks_.
 
+![Event information page](images/manual/event-information.png#themed "Event information")
+
 ## The event dashboard
 
 _Event > Dashboard_ is the first page of the chair area. It shows numbers (submissions, reviews, TPC members) and charts, such as submissions by status, topic and country, reviews by status, and committee members by number of reviews and by invitation status.
 
 * Click **Edit dashboards** to customize it: add charts from the **Components for dashboards** panel, resize or remove each chart, and create, rename or delete dashboards (each dashboard is a tab). Click **Exit edit mode** when you finish.
+
+![Event dashboard](images/manual/event-dashboard.png#themed "Event dashboard")

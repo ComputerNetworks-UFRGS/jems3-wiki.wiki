@@ -19,6 +19,8 @@ Open _Event > Topics_ (page "Event topics").
 
 TPC members (reviewers) can select their topics of interest. The topics of interest define which papers a reviewer can bid for and feed the [assignment suggestion algorithm](TPC-Chair-Additional-Information).
 
+![Event topics page](images/manual/event-topics.png#themed "Event topics")
+
 ## 2. Create the tracks and their files
 
 A **track** groups the papers of an event according to some criterion. An event can have several tracks: for example, a main track, a poster track, a demo track or a workshop track. Open _Submissions > Tracks_ and click **Add** (or the pencil icon to edit a track). Each track has these parts.
@@ -52,9 +54,8 @@ You can add as many track files as you want (for example, one for the regular su
 
 If the event is connected to the Dataverse, the track also has a **Dataverse subcollection** and each track file an **Integrate** option; see [Additional Information](TPC-Chair-Additional-Information).
 
-![Event tracks list](images/jems_7.png "Tracks (older layout)")
-![Track settings with dates](images/jems_8.png "Track dates (older layout)")
-![Track files](images/jems_9.png "Track files (older layout)")
+![List of the tracks of the event](images/manual/tracks-list.png#themed "Event tracks")
+![Track settings: registration dates, submission rules and track files](images/manual/track-settings.png#themed "Track settings and files")
 
 ## 3. Adjust the e-mail templates
 
@@ -66,8 +67,8 @@ Open _Emails > Email templates_. The page lists all the templates of the event (
 
 The Checklist suggests reviewing at least _Email for submission uploaded_, _Email for submission withdrawn_ and _Email for submission change_.
 
-![E-mail templates](images/jems_11.png "Email templates (older layout)")
-![Template of the submission created e-mail](images/jems_12.png "Template editor (older layout)")
+![List of e-mail templates](images/manual/email-templates.png#themed "E-mail templates")
+![E-mail template editor](images/manual/email-template-editor.png#themed "Template editor (On submission create)")
 
 ## 4. Create the submission form (optional)
 
@@ -77,7 +78,7 @@ If someone has already answered the form, editing or deleting a question erases 
 
 The authors fill in this form in the **Extra items** step of the submission.
 
-![Submission form](images/jems_13.png "Submission form (older layout)")
+![Preview of the submission form](images/manual/submission-form.png#themed "Submission form")
 
 ## How authors submit
 

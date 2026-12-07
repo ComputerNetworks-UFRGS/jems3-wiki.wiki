@@ -17,7 +17,7 @@ Open _Reviews > Configuration_ (page "Review configuration"). The **Checklist** 
 4. In **Reviews visible to reviewers**, choose **All**, so that each reviewer can read the reviews of the others before discussing.
 5. Click **Save changes**.
 
-![Rebuttal and discussion periods in the review configuration](images/jems_27.png "Rebuttal and Discussion Messages sections (older layout)")
+![Rebuttal and discussion periods in the review configuration](images/manual/review-settings.png#themed "Review settings: the Rebuttal and Discussion messages sections")
 
 In a multi-round event, rebuttal and discussion are set per round; the messages and rebuttals of previous rounds are shown as read-only. See [Multi-Round Review](Multi-Round-Review).
 
