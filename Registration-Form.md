@@ -5,7 +5,11 @@ To use JEMS you need an account. Registration has two parts: the sign-up form an
 1. Open the sign-up page: [https://jems3.sbc.org.br/signup](https://jems3.sbc.org.br/signup). You can also click **Sign up** on the sign-in page.
 2. Fill in **First name**, **Last name** and **Email**. The e-mail must not be in use by another account.
 3. Solve the reCAPTCHA check and click **Sign up**.
+
+![Sign-up page with First name, Last name and Email](images/manual/signup-form.png#themed "The sign-up form")
 4. The page _Sign up completed_ asks you to check your e-mail for the confirmation link.
+
+![Sign up completed page asking to check the e-mail](images/manual/signup-complete.png#themed "Sign up completed")
 
 ## Complete your registration
 
