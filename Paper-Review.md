@@ -44,10 +44,10 @@ Open _Reviews > Review form_ and click **Edit** (the page shows a preview of the
 ![Preview of the review form](images/manual/review-form.png#themed "Review form")
 ![Editing a question of the review form](images/manual/review-form-editor.png#themed "Editing a question of the review form")
 
-For checkbox and radio questions you must define two parameters: the **Weight** and the **Global weight**. The sum of all the weights must be either 1 or 0, and so must the sum of all the global weights (otherwise JEMS refuses to save). These weights are used to calculate the average and the global (weighted) average of a paper, which can be used to rank the papers. In the Submissions list they appear as **Avg.** and **WAvg.**; here the second one is called GAvg. They are calculated as follows:
+For checkbox and radio questions you must define two parameters: the **Weight** and the **Global weight**. The sum of all the weights must be either 1 or 0, and so must the sum of all the global weights (otherwise JEMS refuses to save). These weights are used to calculate the average and the global (weighted) average of a paper, which can be used to rank the papers. In the Submissions list they appear as **Avg.** and **WAvg.**. They are calculated as follows:
 
 * Average (Avg) = sum(average(i))/N, where i: {1..N}, and N is the number of reviews of the paper
-* Global Average (GAvg) = sum(average(i)\*weight(i))/sum(weight(i)), where i: {1..N}, and N is the number of reviews of the paper
+* Weighted Average (WAvg.) = sum(average(i)\*weight(i))/sum(weight(i)), where i: {1..N}, and N is the number of reviews of the paper
 
 The average and weight of the i'th review are given by:
 
@@ -90,9 +90,9 @@ Review | Average | Weight
 Therefore,
 
 * Avg = (8 + 10 + 10) / 3 = 9.33
-* GAvg = (8 \* 0.6 + 10 \* 1.0 + 10 \* 1.0) / (0.6 + 1.0 + 1.0) = 9.53
+* WAvg. = (8 \* 0.6 + 10 \* 1.0 + 10 \* 1.0) / (0.6 + 1.0 + 1.0) = 9.53
 
-In the example, Reviewer 1 gave the lowest score but this review has the lowest influence in the Global Average of the paper, because the score of question 3 (Confidence) is lower than that of the other two reviewers.
+In the example, Reviewer 1 gave the lowest score but this review has the lowest influence in the weighted average (WAvg.) of the paper, because the score of question 3 (Confidence) is lower than that of the other two reviewers.
 
 Click **Save form** to save the changes. If reviews were already filled in, deleting a question or choice erases the corresponding answers; JEMS asks for confirmation first.
 
